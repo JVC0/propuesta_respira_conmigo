@@ -13,6 +13,7 @@ html { scrollbar-gutter:stable; }
 .nav-header[data-area="medicaer"], .nav-quick[data-area="medicaer"] { --nav-accent:#00678f; --nav-deep:#004f6e; --nav-mist:#d3eaf6; --nav-split:-40%; --nav-wave-a:#004f6e; --nav-wave-b:#2fa8d8; }
 .nav-header { transition:--nav-accent .45s ease, --nav-deep .45s ease, --nav-mist .45s ease, --nav-split 1.5s cubic-bezier(.55, 0, .3, 1), --nav-wave-a .6s ease, --nav-wave-b .6s ease; }
 .nav-header a, .nav-quick a { color:var(--nav-deep); }
+.nav-header :focus-visible { outline-color:var(--nav-deep); }
 .nav-wrap { width:min(1520px, 100% - calc(2.5 * var(--r))); margin-inline:auto; }
 .nav-header ul { margin-block:0; }
 
