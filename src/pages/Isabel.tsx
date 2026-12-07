@@ -1,6 +1,6 @@
 import { PageHead } from '../components/PageHead'
 import { ArticleSection, BulletList } from '../components/blocks'
-import { Ctas } from '../components/ui'
+import { Closing, Ctas } from '../components/ui'
 
 const AREAS = ['Fisioterapia respiratoria pediátrica', 'Enfermedades respiratorias crónicas', 'Bronquiectasias y manejo de secreciones', 'Valoración y entrenamiento de musculatura respiratoria', 'Vía aérea superior', 'Prehabilitación y recuperación tras cirugía', 'Ejercicio respiratorio y readaptación física', 'Pacientes con necesidades respiratorias complejas']
 
@@ -42,6 +42,8 @@ export function Isabel() {
         <ArticleSection title="Beca SEPAR Solidaria" text="En 2014 fue beneficiaria de una Beca SEPAR Solidaria y participó en Nicaragua como docente de médicos, enfermeros y fisioterapeutas." />
         <ArticleSection title="Forma de trabajar" text="No todas las personas necesitan las mismas técnicas ni el mismo número de sesiones. El primer paso es valorar, establecer objetivos y decidir qué puede aportar la fisioterapia respiratoria. En algunos casos será tratamiento específico; en otros, ejercicio, entrenamiento, educación, seguimiento o derivación. La tecnología puede ayudar, pero no sustituye el razonamiento clínico." />
       </div>
+
+      <Closing items={[{ label: 'Pedir cita', contact: 'clinica' }]} />
     </>
   )
 }

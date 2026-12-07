@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import { PageHead } from '../components/PageHead'
 import { ArticleSection, ProductStage, Rows, Tiles } from '../components/blocks'
 import { groupPath } from '../components/links'
-import { Ctas, Photo } from '../components/ui'
+import { Closing, Ctas, Photo } from '../components/ui'
 import { CLINIC_AREAS, PAGES, type ContentPage } from '../content/pages'
 import { GROUPS, PRODUCTS } from '../content/catalog'
 import { Steps } from '../components/Steps'
@@ -37,6 +37,7 @@ export function Clinica() {
         <div className="wrap">
           <h2>Cómo empezamos</h2>
           <div className="mt-10"><Steps /></div>
+          <Ctas items={[{ label: 'Pedir cita', contact: 'clinica' }]} />
         </div>
       </section>
     </>
@@ -92,6 +93,8 @@ export function Medicaer() {
           </ul>
         </div>
       </section>
+
+      <Closing items={[{ label: 'Solicitar asesoramiento', contact: 'medicaer' }]} />
     </>
   )
 }
@@ -146,6 +149,8 @@ export function Instalaciones() {
           <p><Link to="/contacto">Ver dirección y horario</Link></p>
         </ArticleSection>
       </div>
+
+      <Closing items={[{ label: 'Pedir cita', contact: 'clinica' }]} />
     </>
   )
 }

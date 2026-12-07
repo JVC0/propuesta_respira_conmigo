@@ -156,7 +156,7 @@ export function Home() {
               Tutora de prácticas clínicas del Grado en Fisioterapia de la Universidad Europea de
               Canarias, con trayectoria docente previa y Beca SEPAR Solidaria 2014.
             </p>
-            <Ctas items={[{ label: 'Conocer mi trayectoria', to: '/isabel-zaldua' }]} />
+            <Ctas items={[{ label: 'Pedir cita', contact: 'clinica' }, { label: 'Conocer mi trayectoria', to: '/isabel-zaldua' }]} />
           </div>
         </div>
       </section>
@@ -221,6 +221,7 @@ export function Home() {
         <div className="wrap">
           <h2>Cómo empezamos</h2>
           <div className="mt-10"><Steps /></div>
+          <Ctas items={[{ label: 'Pedir cita', contact: 'clinica' }]} />
         </div>
       </section>
 
