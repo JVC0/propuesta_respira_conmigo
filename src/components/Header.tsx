@@ -56,7 +56,6 @@ export function Header({ area: routeArea }: { area: Area }) {
         className="nav-header"
         data-area={area}
         data-open={open || undefined}
-        data-switched={trail.leaving !== null || undefined}
         onKeyDown={(event) => {
           if (event.key !== 'Escape' || !open) return
           setOpenAt(null)
