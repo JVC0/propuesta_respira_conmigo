@@ -69,7 +69,8 @@ export function Contact() {
             <input className="mt-[0.15rem] size-[22px] min-h-0 flex-none accent-accent" type="checkbox" required />
             <span>He leído y acepto la <Link to="/privacidad">política de privacidad</Link>.</span>
           </label>
-          <button className="button" type="submit">
+          <p id="aviso-correo" className="text-[0.88rem] text-muted">Al pulsar el botón se abrirá tu programa de correo con la solicitud preparada. Para que nos llegue, tienes que enviarla.</p>
+          <button className="button" type="submit" aria-describedby="aviso-correo">
             {area === 'medicaer' ? 'Contactar con MedicAer' : 'Pedir cita'}
           </button>
           <p role="status" className={sent ? 'rounded-[10px] bg-white px-4 py-[0.8rem]' : 'sr-only'}>
