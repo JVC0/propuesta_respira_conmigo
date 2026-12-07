@@ -53,10 +53,10 @@ function Door({ area, media, name, text, action, more }: {
       <div className="h-[clamp(80px,calc(100vh-540px),300px)] max-md:hidden">{media}</div>
       <div className="on-dark flex flex-1 flex-col p-[clamp(1.1rem,min(2.6vw,3vh),2.25rem)] max-md:p-3">
         <h2 className="mb-2 text-[clamp(1.4rem,2.6vw,2.2rem)] max-md:[@media(max-height:680px)]:mb-1 max-md:[@media(max-height:680px)]:text-[1.2rem]">{name}</h2>
-        <p className="flex-1 max-md:mb-3 max-md:text-[0.9rem] max-md:leading-[1.4] max-md:[@media(max-height:680px)]:hidden">{text}</p>
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+        <p className="flex-1 max-md:mb-3 max-md:text-[0.9rem] max-md:leading-[1.4]">{text}</p>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 max-md:gap-y-0">
           <Link className="button max-md:min-h-[44px] max-md:w-full" to={action.to}>{action.label}</Link>
-          <Link className="max-md:hidden" to={more.to}>{more.label}</Link>
+          <Link className="max-md:flex max-md:min-h-[44px] max-md:w-full max-md:items-center max-md:justify-center max-md:text-[0.9rem]" to={more.to}>{more.label}</Link>
         </div>
       </div>
     </div>
