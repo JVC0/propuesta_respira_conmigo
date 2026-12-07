@@ -1,0 +1,115 @@
+/* Solo se buscan clases en src/ (sin los datos del catálogo). */
+@import 'tailwindcss' source('./');
+@source not './data';
+
+/* Colores de marca (de los logotipos), tipografías y puntos de corte. */
+@theme {
+  --color-purple: #724587;
+  --color-purple-deep: #56306a;
+  --color-blue: #008ec6;
+  --color-blue-deep: #00678f;
+  --color-ink: #2d2636;
+  --color-muted: #5d5667;
+  --color-line: #e4dfea;
+
+  --font-display: 'Marcellus', Georgia, serif;
+  --font-sans: 'Figtree', Verdana, sans-serif;
+
+  /* max-lg = hasta 960px, max-md = hasta 760px, max-sm = hasta 560px */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 561px;
+  --breakpoint-md: 761px;
+  --breakpoint-lg: 961px;
+}
+
+/* Cambian según el área (data-area); inline para que se resuelvan en cada bloque. */
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-mist: var(--mist);
+}
+
+@utility wrap {
+  width: min(1140px, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+@utility section-y {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+@layer base {
+  :root,
+  [data-area='clinica'] {
+    --accent: var(--color-purple);
+    --accent-deep: var(--color-purple-deep);
+    --mist: #f6f2f9;
+  }
+  [data-area='medicaer'] {
+    --accent: var(--color-blue-deep);
+    --accent-deep: #004f6e;
+    --mist: #eef7fc;
+  }
+
+  /* Que la barra de acciones fija no tape lo que recibe el foco. */
+  @media (max-width: 960px) {
+    html { scroll-padding-bottom: 5rem; }
+  }
+
+  :root {
+    color-scheme: light;
+    font-family: var(--font-sans);
+    font-size: 106.25%;
+    line-height: 1.6;
+    color: var(--color-ink);
+    background: #fff;
+  }
+
+  img, iframe { display: inline; vertical-align: baseline; }
+  a { color: var(--accent); text-decoration-line: underline; text-underline-offset: 0.2em; }
+  a:hover { color: var(--accent-deep); }
+  :focus-visible { outline: 3px solid var(--color-blue); outline-offset: 2px; }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.18;
+    color: var(--accent-deep);
+    margin: 0 0 0.6em;
+    text-wrap: balance;
+  }
+  h1 { font-size: clamp(2rem, 5.2vw, 3.4rem); }
+  h2 { font-size: clamp(1.5rem, 3vw, 2.15rem); }
+  h3 { font-size: 1.3rem; }
+  p { margin: 0 0 1em; max-width: 68ch; }
+  ul, ol { margin: 0 0 1em; }
+  address { font-style: normal; margin-bottom: 0.6em; }
+
+  input, select {
+    width: 100%;
+    min-height: 46px;
+    padding: 0.5rem 0.8rem;
+    font: 400 1rem var(--font-sans);
+    color: var(--color-ink);
+    background: #fff;
+    border: 1px solid #857d91;
+    border-radius: 10px;
+  }
+  input::placeholder { color: #757575; }
+}
+
+/* Lo único que se repite lo bastante como para tener clase propia. */
+@layer components {
+  .button {
+    @apply inline-flex min-h-[46px] cursor-pointer items-center justify-center rounded-[999px] border-2 border-accent bg-accent px-[1.4rem] py-[0.55rem] text-center text-[0.95rem] leading-[1.2] font-bold text-white no-underline;
+  }
+  .button:hover {
+    @apply border-accent-deep bg-accent-deep text-white;
+  }
+  .button--ghost {
+    @apply bg-transparent text-accent;
+  }
+  .actions {
+    @apply mt-6 flex flex-wrap gap-3;
+  }
+}

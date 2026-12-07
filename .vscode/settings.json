@@ -1,0 +1,6 @@
+{
+  // Los .css usan Tailwind: así el editor reconoce @theme, @apply, @utility y @source.
+  "files.associations": { "*.css": "tailwindcss" },
+  // La web usa una letra base de 17px (font-size: 106.25% en src/index.css).
+  "tailwindCSS.rootFontSize": 17
+}
