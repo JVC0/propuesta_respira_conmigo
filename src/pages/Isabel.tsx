@@ -36,7 +36,7 @@ export function Isabel() {
               </li>
             ))}
           </ol>
-          <p>Colegiada n.º 59.</p>
+          <p className="pl-[7.25rem]">Colegiada n.º 59.</p>
         </ArticleSection>
         <ArticleSection title="Docencia" text="Participación en actividades docentes dirigidas a profesionales sanitarios en el Servicio Canario de la Salud, Atención Primaria, el Colegio Profesional de Fisioterapeutas y ESSSCAN. Actualmente es tutora de prácticas clínicas del Grado en Fisioterapia de la Universidad Europea de Canarias." />
         <ArticleSection title="Beca SEPAR Solidaria" text="En 2014 fue beneficiaria de una Beca SEPAR Solidaria y participó en Nicaragua como docente de médicos, enfermeros y fisioterapeutas." />
