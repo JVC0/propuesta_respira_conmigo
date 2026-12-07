@@ -15,7 +15,6 @@ function App() {
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', SITE.url + route.path)
   }, [route])
 
-  // Al cambiar de página, el foco va al título para que teclado y lector de pantalla empiecen ahí.
   const previous = useRef(pathname)
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -31,7 +30,7 @@ function App() {
       <a className="absolute left-[-999px] focus:left-4 focus:top-4 focus:z-40 focus:bg-white focus:px-4 focus:py-2" href="#contenido">Saltar al contenido</a>
       <Header area={route.area} />
       <main id="contenido">{route.element}</main>
-      <Footer />
+      <Footer area={route.area} />
     </div>
   )
 }

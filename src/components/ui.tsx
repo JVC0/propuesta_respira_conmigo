@@ -19,7 +19,6 @@ export function Ctas({ items, className = '' }: { items: Cta[]; className?: stri
   )
 }
 
-/** Trazo de respiración: inspiración corta, espiración larga. Es la firma visual de la web. */
 export function BreathLine({ className }: { className: string }) {
   const gradient = useId()
   return (
@@ -32,15 +31,20 @@ export function BreathLine({ className }: { className: string }) {
     >
       <defs>
         <linearGradient id={gradient} gradientUnits="userSpaceOnUse" x1="0" x2="1200">
-          <stop offset="0.35" stopColor="#724587" />
-          <stop offset="0.65" stopColor="#008ec6" />
+          <stop offset="0.35" style={{ stopColor: 'var(--accent)' }} />
+          <stop offset="0.65" style={{ stopColor: 'var(--wave)' }} />
         </linearGradient>
       </defs>
-      <path className="stroke-[2.5] [stroke-linecap:round] [vector-effect:non-scaling-stroke]" stroke={`url(#${gradient})`} d="M0 56C50 56 70 10 120 10S210 56 300 56 370 10 420 10 510 56 600 56 670 10 720 10 810 56 900 56 970 10 1020 10 1110 56 1200 56" />
+      <path className="stroke-[3] [stroke-linecap:round] [vector-effect:non-scaling-stroke]" stroke={`url(#${gradient})`} d="M0 70C45 70 55 10 105 10S200 70 300 70C345 70 355 10 405 10S500 70 600 70C645 70 655 10 705 10S800 70 900 70C945 70 955 10 1005 10S1100 70 1200 70" />
     </svg>
   )
 }
 
-export function Photo({ src, alt, eager = false }: { src: string; alt: string; eager?: boolean }) {
-  return <img className="block w-full aspect-4/3 object-cover rounded-[28px_28px_28px_4px]" src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} />
+export function Photo({ src, alt, eager = false, className = 'aspect-4/3' }: {
+  src: string
+  alt: string
+  eager?: boolean
+  className?: string
+}) {
+  return <img className={`wing block w-full object-cover ${className}`} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} />
 }

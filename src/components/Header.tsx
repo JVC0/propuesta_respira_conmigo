@@ -11,20 +11,21 @@ const LOGO_NAMES = { clinica: 'Clínica Respira Conmigo', medicaer: 'MedicAer', 
 const SWITCH = ['medicaer', 'clinica'] as const
 
 export function Header({ area: routeArea }: { area: Area }) {
-  const { pathname, search } = useLocation()
+  const { pathname, search, key } = useLocation()
   const hydrated = useHydrated()
   const path = normalizePath(pathname)
 
-  // Contacto es común: conserva el área desde la que se llega (?area=). El HTML pregenerado no la conoce.
   const asked = hydrated && path === '/contacto' ? new URLSearchParams(search).get('area') : null
   const area: Area = asked === 'medicaer' || asked === 'clinica' ? asked : routeArea
   const current = area === 'comun' ? null : AREAS[area]
 
-  // El botón del área que se abandona retira su pintura.
+  useEffect(() => {
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', area === 'medicaer' ? '#d3eaf6' : '#e4d6ef')
+  }, [area])
+
   const [trail, setTrail] = useState<{ area: Area; leaving: Area | null }>({ area, leaving: null })
   if (trail.area !== area) setTrail({ area, leaving: trail.area })
 
-  // El texto del botón cambia con un fundido: primero se apaga y después se sustituye.
   const action = current?.action ?? 'Contacto'
   const [label, setLabel] = useState(action)
   useEffect(() => {
@@ -33,20 +34,9 @@ export function Header({ area: routeArea }: { area: Area }) {
     return () => clearTimeout(timer)
   }, [label, action])
 
-  // En móvil, la sección activa queda a la vista en la fila desplazable.
-  const sections = useRef<HTMLUListElement>(null)
-  useEffect(() => {
-    const showActive = () => {
-      const list = sections.current
-      if (!list) return
-      const active = list.querySelector('[aria-current]')
-      list.scrollLeft = 0
-      if (active) list.scrollLeft = active.getBoundingClientRect().left - list.getBoundingClientRect().left - 20
-    }
-    showActive()
-    // Las fuentes cambian el ancho de los textos al cargar.
-    document.fonts?.ready.then(showActive)
-  }, [path, area])
+  const [openAt, setOpenAt] = useState<string | null>(null)
+  const open = openAt === key
+  const toggle = useRef<HTMLButtonElement>(null)
 
   const contact = area === 'comun' ? '/contacto' : contactPath(area)
   const whatsapp = whatsappLink()
@@ -62,7 +52,16 @@ export function Header({ area: routeArea }: { area: Area }) {
 
   return (
     <>
-      <header className="nav-header" data-area={area}>
+      <header
+        className="nav-header"
+        data-area={area}
+        data-open={open || undefined}
+        onKeyDown={(event) => {
+          if (event.key !== 'Escape' || !open) return
+          setOpenAt(null)
+          toggle.current?.focus()
+        }}
+      >
         <div className="nav-wrap nav-bar">
           <Link className="nav-logos" to="/" aria-label={`${LOGO_NAMES[area]}, inicio`}>
             {area !== 'medicaer' && (
@@ -72,6 +71,20 @@ export function Header({ area: routeArea }: { area: Area }) {
               <img className="nav-logo-ma" src="/img/logo-medicaer.png" alt="MedicAer" width="640" height="187" />
             )}
           </Link>
+
+          <button
+            ref={toggle}
+            type="button"
+            className="nav-toggle"
+            aria-expanded={open}
+            aria-controls={current ? 'nav-general nav-sections' : 'nav-general'}
+            onClick={() => setOpenAt(open ? null : key)}
+          >
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d={open ? 'M5 5l10 10M15 5L5 15' : 'M3 6h14M3 10h14M3 14h14'} />
+            </svg>
+            Menú
+          </button>
 
           <nav className="nav-switch" aria-label="Área">
             {SWITCH.map((key) => (
@@ -87,7 +100,7 @@ export function Header({ area: routeArea }: { area: Area }) {
             ))}
           </nav>
 
-          <nav className="nav-general" aria-label="General">
+          <nav id="nav-general" className="nav-general" aria-label="General">
             <ul>
               {COMMON.map((item) => (
                 <li key={item.to}>
@@ -105,12 +118,10 @@ export function Header({ area: routeArea }: { area: Area }) {
         </div>
 
         {current && (
-          // La clave por área repite la entrada solo al cambiar de área.
-          <nav key={area} className="nav-sections" aria-label={`Secciones de ${current.name}`}>
-            <ul ref={sections} className="nav-wrap">
+          <nav key={area} id="nav-sections" className="nav-sections" aria-label={`Secciones de ${current.name}`}>
+            <ul className="nav-wrap">
               {current.pages.map((page) => (
                 <li key={page.to}>
-                  {/* Las fichas de producto cuelgan del Catálogo y también lo marcan. */}
                   <NavLink to={page.to} end={page.to !== '/medicaer/catalogo'}>{page.label}</NavLink>
                 </li>
               ))}
@@ -118,7 +129,6 @@ export function Header({ area: routeArea }: { area: Area }) {
           </nav>
         )}
 
-        {/* El degradado queda fijo; lo que se mueve es la onda que lo deja ver. */}
         <svg className="nav-breath" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="nav-aire" gradientUnits="userSpaceOnUse" x1="0" x2="1200">
@@ -135,7 +145,6 @@ export function Header({ area: routeArea }: { area: Area }) {
         </svg>
       </header>
 
-      {/* En móvil y tableta las acciones quedan abajo. En Contacto sobran y podrían tapar el formulario. */}
       {path !== '/contacto' && (
         <nav className="nav-quick" data-area={area} aria-label="Contacto rápido">
           <a href={SITE.phoneHref} aria-label={`Llamar al ${SITE.phone}`}>Llamar</a>

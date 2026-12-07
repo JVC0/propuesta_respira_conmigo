@@ -1,6 +1,3 @@
-// Textos del plan maestro. Las entradillas son los textos definitivos del
-// apartado 25; las secciones desarrollan los apartados 5 a 14.
-
 export type Area = 'clinica' | 'medicaer' | 'comun'
 
 export type Section = {
@@ -17,7 +14,6 @@ export type Cta =
 export type ContentPage = {
   path: string
   area: Area
-  /** Nombre corto para menús y migas. */
   nav: string
   seoTitle: string
   title: string

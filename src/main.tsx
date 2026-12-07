@@ -17,7 +17,5 @@ const app = (
   </StrictMode>
 )
 
-// En producción cada ruta llega pregenerada; en desarrollo el contenedor está vacío.
-// Solo se hidrata si el HTML recibido es el de esta ruta.
 if (root.dataset.path === normalizePath(location.pathname)) hydrateRoot(root, app)
 else createRoot(root).render(app)

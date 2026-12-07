@@ -1,6 +1,4 @@
-/** Fuente única de datos de la empresa. Cambiar aquí actualiza toda la web. */
 export const SITE = {
-  /** Dominio canónico: pendiente de confirmar con la clienta. */
   url: 'https://medicaercanarias.com',
   company: 'MedicAer Canarias SLU',
   nif: 'B76730415',
@@ -23,10 +21,6 @@ export const SITE = {
     'https://www.google.com/maps?q=Calle+P%C3%A9rez+de+Rozas+34,+38004+Santa+Cruz+de+Tenerife&output=embed',
 } as const
 
-/**
- * Precios del catálogo. El plan maestro deja la decisión a dirección, así que
- * están ocultos hasta que se confirmen. Las tarifas de servicios no se publican.
- */
 export const SHOW_PRICES: boolean = false
 
 export const whatsappLink = (message = 'Hola, quiero más información.') =>

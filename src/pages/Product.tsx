@@ -11,18 +11,18 @@ import { crumbs, hours, productMedia } from '../components/styles'
 export function Product({ product }: { product: ProductData }) {
   const [image, setImage] = useState(0)
   const ficha = product.ficha ? FICHAS[product.ficha] : null
-  // Equipos, mascarillas y filtros conservan además las características de la tienda.
   const details = !ficha || ['autocpap', 'mascarillas', 'filtros'].includes(product.ficha!) ? product.description : []
   const related = PRODUCTS.filter((p) => p.group === product.group && p.id !== product.id).slice(0, 4)
 
   return (
-    <div className="wrap section-y">
+    <>
+    <div className="wrap pt-8 pb-[clamp(3rem,6vw,5rem)]">
       <nav className={crumbs} aria-label="Ruta">
         <Link to="/medicaer">MedicAer</Link> / <Link to="/medicaer/catalogo">Catálogo</Link> /{' '}
         <Link to={groupPath(product.group)}>{GROUPS[product.group]}</Link>
       </nav>
 
-      <article className="grid grid-cols-[1fr_1.15fr] items-start gap-[clamp(1.5rem,4vw,3.5rem)] [&>div]:min-w-0 [&>div]:wrap-break-word [&_h1]:text-[clamp(1.7rem,3.5vw,2.4rem)] [&_h2]:mt-8 [&_h2]:text-[1.35rem] max-md:grid-cols-[minmax(0,1fr)]">
+      <article className="grid grid-cols-[1.05fr_1fr] items-start gap-[clamp(1.75rem,5vw,4.5rem)] [&>div]:min-w-0 [&>div]:wrap-break-word [&_h1]:text-[clamp(1.7rem,3.5vw,2.4rem)] [&_h2]:mt-8 [&_h2]:text-[1.35rem] max-md:grid-cols-[minmax(0,1fr)]">
         <div>
           <div className={productMedia}>
             <ProductImage src={product.images[image]} name={product.name} eager />
@@ -41,8 +41,8 @@ export function Product({ product }: { product: ProductData }) {
         <div>
           <h1>{product.name}</h1>
           {SHOW_PRICES && product.price && <p className="text-[1.4rem] font-bold">{formatPrice(product.price)}</p>}
-          <p>Disponibilidad: consúltanos.</p>
-          <div className="actions">
+          <p className="text-muted">Disponibilidad: consúltanos.</p>
+          <div className="actions mt-4 border-b border-line pb-8">
             <a className="button" href={whatsappLink(availabilityMessage(product.name))}>Consultar disponibilidad</a>
             <Link className="button button--ghost" to={contactPath('medicaer', product.name)}>Necesito asesoramiento</Link>
           </div>
@@ -78,7 +78,7 @@ export function Product({ product }: { product: ProductData }) {
             </>
           )}
 
-          <p className="mt-8 rounded-[12px] bg-mist px-5 py-4">
+          <p className="mt-8 rounded-[24px_4px] bg-mist px-6 py-5">
             La elección depende de tu situación y, cuando corresponda, de la prescripción médica.
             {['entrenamiento', 'secreciones'].includes(product.group) && (
               <> Si no sabes qué necesitas, <Link to={contactPath('clinica')}>solicita una valoración</Link>.</>
@@ -87,12 +87,16 @@ export function Product({ product }: { product: ProductData }) {
         </div>
       </article>
 
+    </div>
+
       {related.length > 0 && (
-        <section className="section-y">
-          <h2>En la misma categoría</h2>
-          <ProductGrid products={related} />
+        <section className="section-y bg-mist">
+          <div className="wrap">
+            <h2>En la misma categoría</h2>
+            <ProductGrid products={related} />
+          </div>
         </section>
       )}
-    </div>
+    </>
   )
 }

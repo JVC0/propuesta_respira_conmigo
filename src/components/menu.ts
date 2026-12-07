@@ -1,9 +1,7 @@
 import { PAGES, type Area } from '../content/pages'
 
-// El menú sigue el orden y las entradas del apartado 2 del plan maestro.
-const HIDDEN = ['/medicaer/poligrafia', '/medicaer/care'] // se llega desde Servicios
+const HIDDEN = ['/medicaer/poligrafia', '/medicaer/care']
 const LAST = ['/ejercicio-adaptado', '/fotobiomodulacion']
-// Nombres más cortos para que la banda de secciones quepa en una línea.
 const SHORT: Record<string, string> = { '/prehabilitacion': 'Prehabilitación', '/ejercicio-adaptado': 'Ejercicio' }
 
 const children = (area: Area) =>
@@ -21,7 +19,6 @@ export const AREAS = {
   clinica: { name: 'Respira Conmigo', to: '/respira-conmigo', action: 'Pedir cita', pages: children('clinica') },
 }
 
-// Contacto no va aquí: es el botón de la derecha.
 export const COMMON = [
   { to: '/', label: 'Inicio' },
   { to: '/la-clinica', label: 'La clínica' },

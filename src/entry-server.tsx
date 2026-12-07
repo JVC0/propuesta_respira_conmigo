@@ -1,4 +1,3 @@
-// Punto de entrada del pregenerado: no participa en la recarga en caliente.
 /* eslint-disable react-refresh/only-export-components */
 import { renderToString } from 'react-dom/server'
 import { StaticRouter } from 'react-router'

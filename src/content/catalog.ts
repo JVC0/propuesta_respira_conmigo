@@ -27,7 +27,6 @@ export const GROUPS: Record<string, string> = {
   otros: 'Otros productos',
 }
 
-/** Textos cerrados del apartado 26 del plan maestro. */
 export const FICHAS: Record<string, string> = {
   autocpap: 'Equipo de presión positiva autoajustable para terapia prescrita de apnea obstructiva del sueño. Consultar modelos, accesorios y disponibilidad.',
   mascarillas: 'Interfaces para terapia CPAP. La elección depende del ajuste, confort, necesidades y compatibilidad.',

@@ -1,12 +1,11 @@
 import { Link } from 'react-router'
 import { PageHead } from '../components/PageHead'
-import { ArticleSection, IndexList, PillLinks } from '../components/blocks'
-import { contactPath, groupPath } from '../components/links'
+import { ArticleSection, ProductStage, Rows, Tiles } from '../components/blocks'
+import { groupPath } from '../components/links'
 import { Ctas, Photo } from '../components/ui'
 import { CLINIC_AREAS, PAGES, type ContentPage } from '../content/pages'
-import { GROUPS } from '../content/catalog'
+import { GROUPS, PRODUCTS } from '../content/catalog'
 import { Steps } from '../components/Steps'
-import { article } from '../components/styles'
 
 const EXTRA = ['/fisioterapia-respiratoria-tenerife', '/ejercicio-adaptado', '/fotobiomodulacion']
 
@@ -25,21 +24,35 @@ export function Clinica() {
       </PageHead>
 
       <section className="section-y">
-        <div className="wrap">
-          <h2>Áreas de atención</h2>
-          <IndexList items={[...CLINIC_AREAS, ...extra]} />
+        <div className="wrap grid grid-cols-[1fr_1.6fr] items-start gap-x-12 max-md:grid-cols-[minmax(0,1fr)]">
+          <div className="sticky top-6 max-md:static">
+            <h2>Áreas de atención</h2>
+            <Photo src="/img/sala-tratamiento.webp" alt="Sala de tratamiento con camilla y equipos" className="mt-6 aspect-4/5 max-md:hidden" />
+          </div>
+          <Rows items={[...CLINIC_AREAS, ...extra]} />
         </div>
       </section>
 
       <section className="section-y bg-mist">
         <div className="wrap">
           <h2>Cómo empezamos</h2>
-          <Steps />
-          <Link className="button" to={contactPath('clinica')}>Solicitar valoración</Link>
+          <div className="mt-10"><Steps /></div>
         </div>
       </section>
     </>
   )
+}
+
+const COVERS: Record<string, string> = {
+  equipos: 'dreamstation-auto-cpap-go-viaje',
+  mascarillas: 'mascarilla-dreamwear-nasal',
+  recambios: 'filtros-polen-ultrafino-6-unidades',
+  entrenamiento: 'power-breathe-medic-plus',
+  secreciones: 'shaker-classic',
+  nasal: 'pari-lc-sprint-sinus-year-pack',
+  camaras: 'vortex-con-mascarilla-de-bebe-rana-2-anos',
+  oxigenoterapia: 'pulsioximetro-cms-50n',
+  otros: 'probactis-strep',
 }
 
 export function Medicaer() {
@@ -49,6 +62,7 @@ export function Medicaer() {
       <PageHead
         title="Sueño, CPAP y soluciones respiratorias"
         lead="Te orientamos en la elección, adaptación y cuidado de equipos y accesorios respiratorios. Disponemos de servicios de asesoramiento, alquiler de AutoCPAP, mascarillas, recambios y dispositivos de entrenamiento y manejo de secreciones. La selección se realiza según tus necesidades y, cuando corresponda, la prescripción médica."
+        aside={<ProductStage className="aspect-4/3" slugs={['mascarilla-dreamwear-nasal', 'dreamstation-2-autocpap', 'power-breathe-medic-plus']} />}
       >
         <Ctas items={[{ label: 'Solicitar asesoramiento', contact: 'medicaer' }, { label: 'Ver catálogo', to: '/medicaer/catalogo' }]} />
       </PageHead>
@@ -56,14 +70,26 @@ export function Medicaer() {
       <section className="section-y">
         <div className="wrap">
           <h2>En qué podemos ayudarte</h2>
-          <IndexList items={services} />
+          <div className="mt-8"><Tiles items={services} /></div>
         </div>
       </section>
 
       <section className="section-y bg-mist">
         <div className="wrap">
           <h2>Catálogo por categorías</h2>
-          <PillLinks items={Object.entries(GROUPS).map(([id, label]) => ({ to: groupPath(id), label }))} />
+          <ul role="list" className="mt-8 mb-0 grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-3">
+            {Object.entries(GROUPS).map(([id, label]) => {
+              const image = PRODUCTS.find((p) => p.slug === COVERS[id])?.images[0]
+              return (
+                <li key={id}>
+                  <Link to={groupPath(id)} className="flex h-full items-center gap-4 rounded-[24px_4px] border border-line bg-white p-3 pr-5 leading-[1.3] font-bold text-ink no-underline hover:border-accent hover:text-accent-deep">
+                    {image && <img className="size-[76px] flex-none object-contain" src={image} alt="" width="76" height="76" loading="lazy" />}
+                    {label}
+                  </Link>
+                </li>
+              )
+            })}
+          </ul>
         </div>
       </section>
     </>
@@ -83,22 +109,26 @@ export function Instalaciones() {
       <PageHead
         title="Un espacio dedicado a la respiración"
         lead="Contamos con espacios para valoración, tratamiento individual, atención pediátrica y ejercicio adaptado. Utilizamos tecnología de evaluación y entrenamiento como apoyo al razonamiento clínico. Primero valoramos; después decidimos qué necesitas."
-        photo={{ src: '/img/recepcion.webp', alt: 'Recepción de la clínica con una orquídea y un mensaje en la pared' }}
+        photo={{ src: '/img/sala-ejercicio.webp', alt: 'Sala de ejercicio con bicicleta, pelotas terapéuticas y espejo' }}
       >
         <Ctas items={[{ label: 'Pedir cita', contact: 'clinica' }]} />
       </PageHead>
 
-      <div className="wrap grid grid-cols-[1fr_1fr] gap-x-6 gap-y-10 py-10 [&_h2]:mt-4 [&_h2]:mb-[0.3rem] [&_h2]:text-[1.4rem] max-md:grid-cols-[minmax(0,1fr)]">
+      <div className="wrap section-y grid gap-[clamp(2.5rem,6vw,5rem)]">
         {ROOMS.map((r) => (
-          <section key={r.title}>
-            <Photo src={`/img/${r.photo}.webp`} alt={r.alt} />
-            <h2>{r.title}</h2>
-            <p>{r.text}</p>
+          <section key={r.title} className="group grid grid-cols-[repeat(12,minmax(0,1fr))] items-center gap-x-8 gap-y-4 max-md:grid-cols-[minmax(0,1fr)]">
+            <div className="col-span-8 group-even:order-2 max-md:col-span-1 max-md:group-even:order-none">
+              <Photo src={`/img/${r.photo}.webp`} alt={r.alt} className="aspect-3/2" />
+            </div>
+            <div className="col-span-4 max-md:col-span-1">
+              <h2 className="text-[clamp(1.5rem,2.6vw,2.1rem)]">{r.title}</h2>
+              <p className="m-0 text-[1.08rem]">{r.text}</p>
+            </div>
           </section>
         ))}
       </div>
 
-      <div className={article}>
+      <div className="bg-mist">
         <ArticleSection
           title="Tecnología, según para qué sirve"
           items={[
@@ -109,6 +139,8 @@ export function Instalaciones() {
             'Apoyar la ventilación: equipos de CPAP y AutoCPAP',
           ]}
         />
+      </div>
+      <div>
         <ArticleSection title="Accesibilidad y cómo llegar">
           <p>Espacios sin barreras arquitectónicas y una plaza de aparcamiento reservada para pacientes. Hay paradas de autobús y tranvía a menos de 5 minutos.</p>
           <p><Link to="/contacto">Ver dirección y horario</Link></p>

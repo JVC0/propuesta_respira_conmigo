@@ -10,5 +10,4 @@ export const productPath = (slug: string) => `/medicaer/catalogo/${slug}`
 
 export const groupPath = (group: string) => `/medicaer/catalogo?grupo=${group}`
 
-/** Ruta sin barras finales; la portada queda como "/". */
 export const normalizePath = (pathname: string) => pathname.replace(/\/+$/, '') || '/'

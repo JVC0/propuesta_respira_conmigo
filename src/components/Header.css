@@ -1,18 +1,12 @@
-/* Cabecera «conmutador». Sin capa, para que mande sobre los estilos base de index.css. */
-
-/* Registradas para que el cambio entre áreas sea un fundido, no un salto. */
 @property --nav-accent { syntax:'<color>'; inherits:true; initial-value:#724587; }
 @property --nav-deep { syntax:'<color>'; inherits:true; initial-value:#56306a; }
 @property --nav-mist { syntax:'<color>'; inherits:true; initial-value:#e6dcef; }
-/* Frontera entre el lavanda y el azul del fondo: 50 % en la portada, 140 % todo lavanda, -40 % todo azul. */
 @property --nav-split { syntax:'<percentage>'; inherits:true; initial-value:50%; }
 @property --nav-wave-a { syntax:'<color>'; inherits:true; initial-value:#724587; }
 @property --nav-wave-b { syntax:'<color>'; inherits:true; initial-value:#008ec6; }
 
-/* Reserva el hueco de la barra de desplazamiento para que nada se mueva entre páginas. */
 html { scrollbar-gutter:stable; }
 
-/* --r equivale a 16px y sigue respetando el tamaño de letra del navegador. */
 .nav-header, .nav-quick { --r:calc(1rem / 1.0625); }
 .nav-header[data-area="comun"], .nav-quick[data-area="comun"] { --nav-accent:#724587; --nav-deep:#56306a; --nav-mist:#e6dcef; --nav-split:50%; --nav-wave-a:#724587; --nav-wave-b:#008ec6; }
 .nav-header[data-area="clinica"], .nav-quick[data-area="clinica"] { --nav-accent:#724587; --nav-deep:#56306a; --nav-mist:#e4d6ef; --nav-split:140%; --nav-wave-a:#56306a; --nav-wave-b:#a679bd; }
@@ -20,20 +14,14 @@ html { scrollbar-gutter:stable; }
 .nav-header { transition:--nav-accent .45s ease, --nav-deep .45s ease, --nav-mist .45s ease, --nav-split 1.5s cubic-bezier(.55, 0, .3, 1), --nav-wave-a .6s ease, --nav-wave-b .6s ease; }
 .nav-header a, .nav-quick a { color:var(--nav-deep); }
 .nav-wrap { width:min(1520px, 100% - calc(2.5 * var(--r))); margin-inline:auto; }
-/* index.css da margen inferior a las listas; aquí descuadraría las filas. */
 .nav-header ul { margin-block:0; }
 
 .nav-cta { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:calc(.55 * var(--r)) calc(1.4 * var(--r)); border:2px solid var(--nav-accent); border-radius:999px; background:var(--nav-accent); font:700 calc(.95 * var(--r))/1.2 var(--font-sans); white-space:nowrap; text-decoration:none; cursor:pointer; }
 .nav-header .nav-cta, .nav-quick .nav-cta { color:#fff; }
 .nav-cta:hover { background:color-mix(in srgb, var(--nav-accent) 80%, #000); border-color:color-mix(in srgb, var(--nav-accent) 80%, #000); }
 
-.nav-quick { display:none; }
+.nav-quick, .nav-toggle { display:none; }
 
-/* El color del área baja desde el borde superior y se desvanece hasta el blanco bajo la onda. */
-/* Fondo de dos colores que fluye. La base es lavanda; encima, una capa azul cuyo borde izquierdo
-   es una ola que ondula sin parar. Al cambiar de área el borde avanza (--split): en MedicAer el azul
-   va cubriendo desde la derecha; en Respira Conmigo se retira y el lavanda cubre desde la izquierda.
-   Una tercera capa funde todo hacia el blanco bajo la onda. */
 .nav-header { position:relative; z-index:20; isolation:isolate; background:#e4d6ef; }
 .nav-header::before, .nav-header::after { content:''; position:absolute; top:0; bottom:0; z-index:-1; pointer-events:none; }
 .nav-header::before { left:calc(var(--nav-split) - 70px); right:0; background:#d3eaf6;
@@ -44,28 +32,20 @@ html { scrollbar-gutter:stable; }
 @keyframes ola-borde { to { -webkit-mask-position:0 160px, 139px 0; mask-position:0 160px, 139px 0; } }
 @media (prefers-reduced-motion:reduce) { .nav-header { transition-duration:0s; } .nav-header::before { animation:none; } }
 .nav-bar { display:flex; align-items:center; gap:calc(.7 * var(--r)); min-height:100px; padding-block:calc(.75 * var(--r)); }
-/* En la portada se ven los dos logotipos; en cada área, solo el suyo, que entra con un fundido.
-   El selector está centrado en su propia columna, así que el cambio de logo no lo desplaza. */
 .nav-logos { display:flex; align-items:center; gap:calc(1.25 * var(--r)); flex-shrink:0; }
 .nav-logos img { display:block; width:auto; animation:aparecer .45s ease both; }
 .nav-logo-rc { height:86px; }
 .nav-logo-ma { height:52px; }
-/* En escritorios estrechos el logo se reduce un poco para no tocar el selector centrado. */
 @media (min-width:961px) and (max-width:1279px) { .nav-logo-rc { height:70px; } .nav-logo-ma { height:42px; } }
 @keyframes aparecer { from { opacity:0; } }
 
 .nav-switch { display:flex; gap:4px; padding:4px; border-radius:999px; background:rgba(255,255,255,.6); }
 .nav-header .nav-switch a { display:flex; align-items:center; justify-content:center; min-height:50px; padding:0 calc(.9 * var(--r)); border-radius:999px; font-size:calc(1.08 * var(--r)); font-weight:700; white-space:nowrap; text-decoration:none; }
-/* Cada botón pinta con el color de su propia área, también en la portada. */
 .nav-header .nav-switch a[data-own="clinica"] { --own:#724587; --own-tint:rgba(114,69,135,.16); color:#56306a; }
 .nav-header .nav-switch a[data-own="medicaer"] { --own:#00678f; --own-tint:rgba(0,103,143,.15); color:#004f6e; }
-/* Al pasar el ratón, una pincelada suave de su color cruza el botón (y se retira al salir). */
 .nav-header .nav-switch a:not([aria-current]) { background:linear-gradient(var(--own-tint), var(--own-tint)) no-repeat left / 0% 100%; transition:background-size .45s cubic-bezier(.6, 0, .25, 1); }
 .nav-header .nav-switch a[data-own="medicaer"]:not([aria-current]) { background-position:right; }
 .nav-header .nav-switch a:not([aria-current]):hover, .nav-header .nav-switch a:not([aria-current]):focus-visible { background-size:100% 100%; }
-/* La pincelada va al mismo ritmo que el fondo (1,5 s, misma curva) y en la misma dirección:
-   al ir a MedicAer todo se mueve hacia la izquierda; al ir a Respira Conmigo, hacia la derecha.
-   Primero la pintura abandona el botón anterior (.nav-leaving) y después se pinta el nuevo. */
 .nav-header .nav-switch a { --ritmo:cubic-bezier(.55, 0, .3, 1); transition:color .4s ease .3s; }
 .nav-header .nav-switch a[aria-current="true"] { color:#fff; transition:color .4s ease .85s; }
 
@@ -73,12 +53,10 @@ html { scrollbar-gutter:stable; }
 .nav-header .nav-switch a::before, .nav-header .nav-switch a::after { content:''; position:absolute; inset:0; z-index:-1; border-radius:inherit; pointer-events:none; opacity:0; }
 .nav-header .nav-switch a::before { background:var(--own); }
 .nav-header .nav-switch a::after { background:repeating-linear-gradient(176deg, rgba(255,255,255,.22) 0 2px, transparent 2px 7px); }
-/* Entrada: Respira Conmigo (derecha) se pinta de izquierda a derecha; MedicAer (izquierda), al revés. */
 .nav-header .nav-switch a[aria-current="true"]::before { opacity:1; animation:pintar 1s var(--ritmo) .5s both; }
 .nav-header .nav-switch a[aria-current="true"]::after { animation:pintar 1s var(--ritmo) .5s both, secar 1.4s ease 1.4s both; }
 .nav-header .nav-switch a[data-own="medicaer"][aria-current="true"]::before { animation-name:pintar-izq; }
 .nav-header .nav-switch a[data-own="medicaer"][aria-current="true"]::after { animation-name:pintar-izq, secar; }
-/* Salida: la pintura se retira hacia el botón nuevo, como si pasara de uno a otro. */
 .nav-switch a.nav-leaving::before { opacity:1; animation:retirar-der .75s var(--ritmo) both; }
 .nav-header .nav-switch a[data-own="clinica"].nav-leaving::before { animation-name:retirar-izq; }
 @keyframes pintar {
@@ -106,17 +84,12 @@ html { scrollbar-gutter:stable; }
 .nav-header .nav-general ul a:hover { text-decoration:underline; }
 .nav-header .nav-general a[aria-current="page"] { color:var(--nav-deep); font-weight:700; }
 .nav-general .nav-phone { gap:calc(.75 * var(--r)); font-size:calc(1.05 * var(--r)); }
-/* El botón tiene siempre el mismo ancho: cambia su texto con un fundido, sin empujar la barra. */
 .nav-end > .nav-cta { width:calc(14 * var(--r)); min-height:52px; padding-inline:calc(1 * var(--r)); font-size:calc(1.05 * var(--r)); transition:background-color .45s ease, border-color .45s ease, opacity .3s ease; }
 .nav-cta.nav-cta--swap { opacity:0; }
-/* En la portada ninguna área pesa más: el botón es neutro y lleva a Contacto. */
 .nav-header[data-area="comun"] .nav-cta, .nav-quick[data-area="comun"] .nav-cta { background:#fff; color:var(--nav-deep); border-color:var(--nav-deep); }
 .nav-header[data-area="comun"] .nav-cta:hover, .nav-quick[data-area="comun"] .nav-cta:hover { background:var(--nav-mist); color:var(--nav-deep); }
-/* Estando en Contacto, el botón se marca como página actual con un anillo. */
 .nav-cta[aria-current="page"] { box-shadow:0 0 0 3px #fff, 0 0 0 5px var(--nav-accent); }
 
-/* Escritorio: logos a la izquierda, selector en el centro exacto, botón a la derecha.
-   Debajo, centrados, los enlaces generales con el teléfono y WhatsApp. */
 @media (min-width:961px) {
   .nav-bar { display:grid; grid-template-columns:1fr auto 1fr; grid-template-areas:'logos switch cta' 'general general general'; align-items:center; column-gap:calc(1.5 * var(--r)); row-gap:calc(.25 * var(--r)); min-height:0; padding-block:calc(1 * var(--r)) calc(.5 * var(--r)); }
   .nav-logos { grid-area:logos; justify-self:start; }
@@ -126,7 +99,6 @@ html { scrollbar-gutter:stable; }
   .nav-general .nav-phone { padding-left:calc(1 * var(--r)); }
 }
 
-/* Segundo nivel: una banda propia del área, alineada con el logotipo y en una sola línea. */
 .nav-sections ul { display:flex; flex-wrap:wrap; justify-content:center; gap:calc(.5 * var(--r)); padding-block:calc(.35 * var(--r)); }
 .nav-header .nav-sections a { position:relative; display:flex; align-items:center; min-height:50px; padding:0 calc(.7 * var(--r)); color:var(--color-ink); font-size:calc(1.02 * var(--r)); white-space:nowrap; text-decoration:none; transition:color .2s; }
 .nav-header .nav-sections a::after { content:''; position:absolute; left:calc(.7 * var(--r)); right:calc(.7 * var(--r)); bottom:6px; height:2px; border-radius:2px; background:var(--nav-accent); transform:scaleX(0); transition:transform .25s ease; }
@@ -141,7 +113,6 @@ html { scrollbar-gutter:stable; }
 .nav-sections li:nth-child(8) { animation-delay:.21s } .nav-sections li:nth-child(9) { animation-delay:.24s }
 @keyframes entrar { from { opacity:0; transform:translateY(-4px); } }
 
-/* La onda «respira»: fluye de lado a lado y sube y baja despacio, como una respiración tranquila. */
 .nav-breath { display:block; width:100%; height:30px; fill:none; overflow:hidden; }
 .nav-breath .nav-wave-a { stop-color:var(--nav-wave-a); }
 .nav-breath .nav-wave-b { stop-color:var(--nav-wave-b); }
@@ -154,15 +125,23 @@ html { scrollbar-gutter:stable; }
 }
 
 @media (max-width:960px) {
-  .nav-bar { flex-wrap:wrap; justify-content:space-between; gap:calc(.6 * var(--r)); min-height:0; }
-  .nav-general { order:2; flex:none; width:100%; border-top:1px solid var(--color-line); overflow-x:auto; scrollbar-width:none; }
-  .nav-general ul { margin-inline:calc(-.45 * var(--r)); }
-  .nav-end > .nav-cta, .nav-general .nav-phone { display:none; }
+  .nav-bar { flex-wrap:wrap; justify-content:space-between; gap:calc(.5 * var(--r)); min-height:0; padding-block:calc(.5 * var(--r)); }
+  .nav-toggle { display:inline-flex; align-items:center; gap:calc(.4 * var(--r)); min-height:44px; margin-left:auto; padding:0 calc(.9 * var(--r)); border:1px solid var(--nav-deep); border-radius:999px; background:rgba(255,255,255,.7); color:var(--nav-deep); font:700 calc(.95 * var(--r))/1 var(--font-sans); cursor:pointer; }
+  .nav-toggle svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; }
   .nav-switch { order:1; width:100%; margin:0; }
-  .nav-header .nav-switch a { flex:1; }
+  .nav-header .nav-switch a { flex:1; min-height:44px; font-size:calc(1 * var(--r)); }
+  .nav-end, .nav-general, .nav-sections { display:none; }
+  .nav-header[data-open] .nav-general { display:block; order:2; width:100%; }
+  .nav-header[data-open] .nav-sections { display:block; }
+  .nav-general .nav-phone { display:none; }
+  .nav-general ul, .nav-sections ul { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0 calc(1 * var(--r)); padding:0; }
+  .nav-sections ul { border-top:1px solid rgba(45,38,54,.2); padding-block:calc(.35 * var(--r)); }
+  .nav-header .nav-general ul a, .nav-header .nav-sections a { height:100%; min-height:44px; padding:calc(.3 * var(--r)) 0; line-height:1.3; white-space:normal; font-size:calc(1 * var(--r)); }
+  .nav-header .nav-sections a::after { display:none; }
+  .nav-header .nav-sections a[aria-current="page"] { text-decoration:underline 2px var(--nav-accent); text-underline-offset:.35em; }
   .nav-logo-rc { height:46px; }
   .nav-logo-ma { height:26px; }
-  .nav-sections ul { flex-wrap:nowrap; justify-content:flex-start; overflow-x:auto; scrollbar-width:thin; }
+  .nav-breath { height:18px; }
   .nav-quick { display:flex; align-items:center; gap:calc(.25 * var(--r)); position:fixed; left:0; right:0; bottom:0; z-index:30; padding:calc(.5 * var(--r)) calc(1 * var(--r)) calc(calc(.5 * var(--r)) + env(safe-area-inset-bottom)); background:#fff; border-top:1px solid var(--color-line); font-weight:700; }
   .nav-quick > a:not(.nav-cta) { display:flex; align-items:center; min-height:44px; padding:0 calc(.5 * var(--r)); text-decoration:none; }
   .nav-quick .nav-cta { margin-left:auto; }
@@ -174,4 +153,8 @@ html { scrollbar-gutter:stable; }
   .nav-logo-ma { height:22px; }
   .nav-quick { padding-inline:calc(.5 * var(--r)); font-size:calc(.9 * var(--r)); }
   .nav-quick .nav-cta { padding-inline:calc(.75 * var(--r)); font-size:calc(.82 * var(--r)); }
+}
+@media (max-width:340px) {
+  .nav-quick > a:not(.nav-cta) { padding:0 calc(.25 * var(--r)); }
+  .nav-quick .nav-cta { min-width:0; padding-inline:calc(.6 * var(--r)); white-space:normal; text-align:center; }
 }

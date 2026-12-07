@@ -4,7 +4,6 @@ import { PageHead } from '../components/PageHead'
 import { ArticleSection } from '../components/blocks'
 import { contactPath } from '../components/links'
 import { Ctas } from '../components/ui'
-import { article, linkList } from '../components/styles'
 
 const FAQS = [
   ['¿Necesito derivación médica?', 'No siempre. Depende del motivo de consulta y de la situación clínica. Si durante la valoración detectamos que es necesaria una valoración médica o de otro profesional, lo indicaremos.'],
@@ -21,14 +20,17 @@ export function Faq() {
   return (
     <>
       <PageHead title="Preguntas frecuentes" />
-      <div className="wrap section-y max-w-[820px]">
+      <div className="wrap section-y max-w-[860px]">
         {FAQS.map(([q, a]) => (
-          <details key={q} className="border-t border-line py-[0.9rem]">
-            <summary className="cursor-pointer font-display text-[1.25rem] text-accent-deep">{q}</summary>
-            <p className="mt-[0.6rem] mb-0">{a}</p>
+          <details key={q} className="group border-t border-line">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-5 py-5 font-display text-[clamp(1.2rem,2.2vw,1.55rem)] leading-[1.3] text-accent-deep [&::-webkit-details-marker]:hidden">
+              {q}
+              <span aria-hidden="true" className="relative size-5 flex-none before:absolute before:top-[9px] before:left-0 before:h-[2px] before:w-5 before:bg-accent before:content-[''] after:absolute after:top-0 after:left-[9px] after:h-5 after:w-[2px] after:bg-accent after:content-[''] group-open:after:hidden" />
+            </summary>
+            <p className="mt-0 mb-6">{a}</p>
           </details>
         ))}
-        <p><Link to={contactPath('clinica')}>¿Otra duda? Escríbenos</Link></p>
+        <p className="border-t border-line pt-6"><Link to={contactPath('clinica')}>¿Otra duda? Escríbenos</Link></p>
       </div>
     </>
   )
@@ -60,10 +62,14 @@ export function Resources() {
   return (
     <>
       <PageHead title="Recursos para cuidar tu respiración" lead="Artículos educativos sobre pediatría, vía aérea superior, bronquiectasias, musculatura respiratoria y ejercicio, cirugía y sueño." />
-      <div className={article}>
+      <div>
         <ArticleSection title="Artículos publicados">
-          <ul role="list" className={linkList}>
-            {PUBLISHED.map(([title, slug]) => <li key={slug}><a href={`https://respiraconmigo.com/${slug}/`}>{title}</a></li>)}
+          <ul role="list" className="m-0">
+            {PUBLISHED.map(([title, slug]) => (
+              <li key={slug} className="border-b border-line">
+                <a className="block py-4 font-display text-[clamp(1.25rem,2.2vw,1.6rem)] leading-[1.3] no-underline hover:underline" href={`https://respiraconmigo.com/${slug}/`}>{title}</a>
+              </li>
+            ))}
           </ul>
         </ArticleSection>
         <ArticleSection title="En preparación" items={PLANNED} />

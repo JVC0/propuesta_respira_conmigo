@@ -9,10 +9,11 @@ import { useHydrated } from '../components/useHydrated'
 const normalize = (s: string) =>
   s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[\s-]/g, '')
 
-function FilterButton({ pressed, onClick, children }: { pressed: boolean; onClick: () => void; children: ReactNode }) {
+function FilterButton({ pressed, onClick, count, children }: { pressed: boolean; onClick: () => void; count: number; children: ReactNode }) {
   return (
-    <button type="button" className="min-h-[40px] cursor-pointer rounded-[999px] border border-line bg-white px-4 py-[0.3rem] text-[0.92rem] leading-[normal] text-ink aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-white max-sm:flex-none" aria-pressed={pressed} onClick={onClick}>
-      {children}
+    <button type="button" className="flex min-h-[44px] w-full cursor-pointer items-center justify-between gap-3 rounded-[999px] border border-transparent px-4 py-[0.4rem] text-left text-[0.95rem] leading-[1.25] text-ink hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-white" aria-pressed={pressed} onClick={onClick}>
+      <span>{children}</span>
+      <span className="text-[0.85rem]">{count}</span>
     </button>
   )
 }
@@ -53,35 +54,50 @@ export function Catalog() {
         />
       </PageHead>
 
-      <div className="wrap section-y">
-        <label className="grid max-w-[420px] gap-[0.35rem] font-bold">
-          Buscar por nombre
-          <input type="search" value={query} onChange={(e) => update('buscar', e.target.value)} placeholder="Mascarilla, filtro, Shaker…" />
-        </label>
+      <div className="wrap section-y grid grid-cols-[260px_minmax(0,1fr)] items-start gap-x-10 gap-y-8 max-md:grid-cols-[minmax(0,1fr)]">
+        <div className="sticky top-4 grid min-w-0 gap-5 max-md:static">
+          <label className="grid gap-[0.35rem] font-bold">
+            Buscar por nombre
+            <input type="search" value={query} onChange={(e) => update('buscar', e.target.value)} placeholder="Mascarilla, filtro, Shaker…" />
+          </label>
 
-        <div className="my-5 flex flex-wrap gap-2 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:pb-[0.4rem]" role="group" aria-label="Categorías">
-          <FilterButton pressed={!group} onClick={() => update('grupo', '')}>
-            Todos ({PRODUCTS.length})
-          </FilterButton>
-          {Object.entries(GROUPS).map(([id, label]) => (
-            <FilterButton key={id} pressed={group === id} onClick={() => update('grupo', id)}>
-              {label} ({PRODUCTS.filter((p) => p.group === id).length})
+          <label className="grid gap-[0.35rem] font-bold md:hidden">
+            Categoría
+            <select value={group} onChange={(e) => update('grupo', e.target.value)}>
+              <option value="">Todos ({PRODUCTS.length})</option>
+              {Object.entries(GROUPS).map(([id, label]) => (
+                <option key={id} value={id}>{label} ({PRODUCTS.filter((p) => p.group === id).length})</option>
+              ))}
+            </select>
+          </label>
+
+          <div className="grid min-w-0 gap-1 max-md:hidden" role="group" aria-label="Categorías">
+            <FilterButton pressed={!group} onClick={() => update('grupo', '')} count={PRODUCTS.length}>
+              Todos
             </FilterButton>
-          ))}
+            {Object.entries(GROUPS).map(([id, label]) => (
+              <FilterButton key={id} pressed={group === id} onClick={() => update('grupo', id)} count={PRODUCTS.filter((p) => p.group === id).length}>
+                {label}
+              </FilterButton>
+            ))}
+          </div>
         </div>
 
-        <p role="status">{results.length === 1 ? '1 producto' : `${results.length} productos`}</p>
+        <div className="min-w-0">
+          <h2 className="mb-1 text-[1.7rem]">{GROUPS[group] ?? 'Todos los productos'}</h2>
+          <p role="status" className="m-0 text-muted">{results.length === 1 ? '1 producto' : `${results.length} productos`}</p>
 
-        {results.length ? (
-          <ProductGrid products={results} />
-        ) : (
-          <div className="rounded-[16px] bg-mist p-8">
-            <p>No hay productos con esa búsqueda. Prueba con otra palabra o pregúntanos.</p>
-            <button type="button" className="button button--ghost" onClick={() => setParams({}, { replace: true })}>
-              Ver todo el catálogo
-            </button>
-          </div>
-        )}
+          {results.length ? (
+            <ProductGrid products={results} />
+          ) : (
+            <div className="wing mt-6 bg-mist p-8">
+              <p>No hay productos con esa búsqueda. Prueba con otra palabra o pregúntanos.</p>
+              <button type="button" className="button button--ghost" onClick={() => setParams({}, { replace: true })}>
+                Ver todo el catálogo
+              </button>
+            </div>
+          )}
+        </div>
       </div>
     </>
   )

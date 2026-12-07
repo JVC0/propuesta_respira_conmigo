@@ -27,7 +27,7 @@ revisar el SEO hay que servir `dist/` con un servidor estático que entregue `ru
 | Colores, fuentes, puntos de corte y botones (Tailwind CSS 4) | `src/index.css` |
 | Estilos de cada bloque | Utilidades de Tailwind en el propio componente (`src/pages/`, `src/components/`) |
 | Combinaciones de utilidades repetidas | `src/components/styles.ts` |
-| Bloques repetidos (listas, secciones, rejilla de productos) | `src/components/blocks.tsx` |
+| Bloques repetidos (índices, secciones, rejilla de productos) | `src/components/blocks.tsx` |
 
 Los textos de portada, Isabel, La clínica, catálogo y preguntas frecuentes están en `src/pages/`.
 
@@ -87,7 +87,7 @@ Decisiones y datos de la clienta (apartado 27 del plan):
 ## Pendiente de desarrollo
 
 - **Formulario:** no hay servidor. Al enviar, abre el correo del visitante con la solicitud preparada.
-- **Reseñas de Google:** hay un enlace a la ficha; falta integrar el Perfil de Empresa.
+- **Reseñas de Google:** la portada no tiene bloque de opiniones; falta integrar el Perfil de Empresa.
 - **Reserva en línea:** «Pedir cita» lleva al formulario de contacto hasta tener un enlace de reserva.
 - **Recursos:** los artículos enlazan a la web actual y deben migrarse antes de sustituirla. Los diez temas
   nuevos figuran como «en preparación», sin texto.

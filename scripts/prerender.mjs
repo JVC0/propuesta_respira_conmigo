@@ -1,5 +1,3 @@
-// Genera un HTML por ruta (título, descripción, canónica y datos estructurados),
-// además de sitemap.xml, robots.txt y 404.html.
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
 import { resolve } from 'node:path'

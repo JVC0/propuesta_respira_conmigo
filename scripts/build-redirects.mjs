@@ -1,11 +1,8 @@
-// Propone el mapa de redirecciones 301 a partir de docs/urls-antiguas.txt (sitemaps de las
-// dos webs actuales). Es un borrador: debe revisarse antes de publicar. Uso: npm run redirecciones
 import { readFile, writeFile } from 'node:fs/promises'
 
 const products = JSON.parse(await readFile('src/data/products.json', 'utf8'))
 const urls = (await readFile('docs/urls-antiguas.txt', 'utf8')).split(/\r?\n/).filter(Boolean)
 
-/** La primera regla que coincide con la ruta antigua gana. */
 const RULES = [
   [/^\/oxigenoterapia\/$/, '/medicaer/catalogo?grupo=oxigenoterapia'],
   [/^\/$/, '/'],
@@ -46,11 +43,9 @@ const rows = urls.map((url) => {
   const { pathname } = new URL(url)
   const product = pathname.startsWith('/producto/') && products.find((p) => pathname === `/producto/${p.slug}/`)
   if (product) return [url, `/medicaer/catalogo/${product.slug}`, 'producto']
-  // En la tienda, esta ruta es una categoría de productos y no la página clínica.
   if (url === 'https://medicaercanarias.com/fisioterapia-respiratoria/') return [url, '/medicaer/catalogo', 'regla']
   const rule = RULES.find(([pattern]) => pattern.test(pathname))
   if (rule) return [url, rule[1], pathname.startsWith('/producto/') ? 'revisar: producto sin coincidencia' : 'regla']
-  // Artículos antiguos: el plan pide conservarlos si tienen autoridad.
   return [url, '', 'revisar: conservar o migrar el artículo']
 })
 

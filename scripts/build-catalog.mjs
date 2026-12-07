@@ -1,11 +1,8 @@
-// Convierte la exportación de WooCommerce (data/productos.csv) en src/data/products.json
-// y descarga las fotografías a public/products. Uso: npm run catalogo
 import { mkdir, readFile, writeFile, access } from 'node:fs/promises'
 import sharp from 'sharp'
 
 const root = new URL('../', import.meta.url)
 
-/** Filas que no son productos de catálogo. */
 const EXCLUDED = {
   1439: 'Servicio de fisioterapia (se explica en el área clínica)',
   1440: 'Servicio de fisioterapia (se explica en el área clínica)',
@@ -18,10 +15,6 @@ const EXCLUDED = {
   6434: 'Fila de prueba ("Prueba")',
 }
 
-/**
- * Correcciones sobre la exportación: erratas y descripciones con promesas sanitarias,
- * que el plan maestro (apartados 15 y 21) no permite. Pendientes de visto bueno.
- */
 const OVERRIDES = {
   1303: { text: 'Spray nasal de 100 ml para la higiene diaria de la nariz en niños de 0 a 6 años.' },
   1304: { name: 'Quinton Nasal Higiene Diaria Isotónico', text: 'Spray nasal de 150 ml de agua de mar en solución isotónica, para la higiene nasal.' },
@@ -68,7 +61,6 @@ const decode = (s) =>
   s.replace(/&(#\d+|\w+);/g, (m, e) =>
     e[0] === '#' ? String.fromCodePoint(Number(e.slice(1))) : (ENTITIES[e] ?? m))
 
-/** HTML de WordPress → lista de párrafos (string) y listas (string[]). */
 function toBlocks(html) {
   const text = html
     .replace(/\\n/g, '\n')
@@ -100,7 +92,6 @@ const slugify = (s) =>
 const toPrices = (s) =>
   s.split('-').map((v) => Number(v.trim().replace(',', '.'))).filter((n) => n > 0)
 
-/** Grupos del catálogo, siguiendo el apartado 14 del plan maestro. */
 function groupOf(name, categories) {
   const n = name.toLowerCase()
   if (/probactis|dermo/.test(n)) return 'otros'
@@ -115,7 +106,6 @@ function groupOf(name, categories) {
   return 'otros'
 }
 
-/** Textos de ficha cerrados en el apartado 26 del plan maestro. */
 function fichaOf(name, group) {
   const n = name.toLowerCase()
   if (group === 'equipos' && /auto/.test(n)) return 'autocpap'
@@ -200,7 +190,6 @@ for (const row of parents) {
     attributes,
     price: prices.length ? [Math.min(...prices), Math.max(...prices)] : null,
     images,
-    // 1 = publicado, 0 = privado, -1 = borrador en la tienda actual
     status: Number(row.Publicado),
   })
 }
