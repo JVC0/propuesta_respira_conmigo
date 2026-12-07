@@ -4,6 +4,7 @@ import { SITE, whatsappLink } from '../config'
 import { Address, Hours } from '../components/Nap'
 import { PageHead } from '../components/PageHead'
 import { useHydrated } from '../components/useHydrated'
+import { tapLink } from '../components/styles'
 
 const AREAS = { clinica: 'Clínica (fisioterapia)', medicaer: 'MedicAer (sueño y CPAP)' }
 type AreaKey = keyof typeof AREAS
@@ -65,7 +66,7 @@ export function Contact() {
               {Object.entries(AREAS).map(([id, label]) => <option key={id} value={id}>{label}</option>)}
             </select>
           </label>
-          <label className="flex items-start gap-[0.7rem]">
+          <label className="flex min-h-[44px] items-start gap-[0.7rem] py-[0.6rem]">
             <input className="mt-[0.15rem] size-[22px] min-h-0 flex-none accent-accent" type="checkbox" required />
             <span>He leído y acepto la <Link to="/privacidad">política de privacidad</Link>.</span>
           </label>
@@ -86,7 +87,7 @@ export function Contact() {
         <div>
           <h2>Teléfono y WhatsApp</h2>
           <p className="mb-[0.2rem] font-display text-[clamp(2.2rem,4vw,3rem)]"><a href={SITE.phoneHref}>{SITE.phone}</a></p>
-          <p><a href={whatsappLink(topic ? `Hola, tengo una consulta sobre: ${topic}` : undefined)}>Escribir por WhatsApp</a></p>
+          <p><a className={tapLink} href={whatsappLink(topic ? `Hola, tengo una consulta sobre: ${topic}` : undefined)}>Escribir por WhatsApp</a></p>
           <h2>Dirección y horario</h2>
           <Address />
           <Hours />
@@ -96,7 +97,7 @@ export function Contact() {
             <div className="mt-4 h-[280px] w-full rounded-[28px_6px] flex flex-col items-center justify-center gap-2 bg-mist p-4 text-center">
               <button type="button" className="button button--ghost" onClick={() => setShowMap(true)}>Cargar el mapa de Google</button>
               <p className="m-0 text-[0.88rem] text-muted">Al cargarlo, Google puede usar cookies.</p>
-              <a href={SITE.mapsUrl}>Abrir en Google Maps</a>
+              <a className={tapLink} href={SITE.mapsUrl}>Abrir en Google Maps</a>
             </div>
           )}
         </div>

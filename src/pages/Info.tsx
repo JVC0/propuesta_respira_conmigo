@@ -4,6 +4,7 @@ import { PageHead } from '../components/PageHead'
 import { ArticleSection } from '../components/blocks'
 import { contactPath } from '../components/links'
 import { Ctas } from '../components/ui'
+import { tapLink } from '../components/styles'
 
 const FAQS = [
   ['¿Necesito derivación médica?', 'No siempre. Depende del motivo de consulta y de la situación clínica. Si durante la valoración detectamos que es necesaria una valoración médica o de otro profesional, lo indicaremos.'],
@@ -30,7 +31,7 @@ export function Faq() {
             <p className="mt-0 mb-6">{a}</p>
           </details>
         ))}
-        <p className="border-t border-line pt-6"><Link to={contactPath('clinica')}>¿Otra duda? Escríbenos</Link></p>
+        <p className="border-t border-line pt-6"><Link className={tapLink} to={contactPath('clinica')}>¿Otra duda? Escríbenos</Link></p>
       </div>
     </>
   )

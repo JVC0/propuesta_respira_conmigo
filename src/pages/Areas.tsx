@@ -6,6 +6,7 @@ import { Closing, Ctas, Photo } from '../components/ui'
 import { CLINIC_AREAS, PAGES, type ContentPage } from '../content/pages'
 import { GROUPS, PRODUCTS } from '../content/catalog'
 import { Steps } from '../components/Steps'
+import { tapLink } from '../components/styles'
 
 const EXTRA = ['/fisioterapia-respiratoria-tenerife', '/ejercicio-adaptado', '/fotobiomodulacion']
 
@@ -146,7 +147,7 @@ export function Instalaciones() {
       <div>
         <ArticleSection title="Accesibilidad y cómo llegar">
           <p>Espacios sin barreras arquitectónicas y una plaza de aparcamiento reservada para pacientes. Hay paradas de autobús y tranvía a menos de 5 minutos.</p>
-          <p><Link to="/contacto">Ver dirección y horario</Link></p>
+          <p><Link className={tapLink} to="/contacto">Ver dirección y horario</Link></p>
         </ArticleSection>
       </div>
 

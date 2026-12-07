@@ -12,7 +12,7 @@ export function Footer({ area }: { area: Area }) {
   const isHome = path === '/'
   const asked = hydrated && path === '/contacto' ? new URLSearchParams(search).get('area') : null
   return (
-    <footer data-area={asked ?? area} className="on-dark bg-(--footer) pt-[clamp(3rem,6vw,4.5rem)] pb-10 text-[0.95rem] max-lg:pb-28 [&_h2]:text-[1.2rem] [&_li]:py-[0.2rem] [&_li]:wrap-anywhere">
+    <footer data-area={asked ?? area} className="on-dark bg-(--footer) pt-[clamp(3rem,6vw,4.5rem)] pb-10 text-[0.95rem] max-lg:pb-28 [&_h2]:text-[1.2rem] [&_a]:inline-flex [&_a]:min-h-[44px] [&_a]:min-w-[44px] [&_a]:items-center [&_li]:wrap-anywhere">
       <div className="wrap">
         {!isHome && (
           <p className="mb-10 max-w-[32ch] text-balance font-display text-[clamp(1.7rem,3.6vw,2.7rem)] leading-[1.2]">
