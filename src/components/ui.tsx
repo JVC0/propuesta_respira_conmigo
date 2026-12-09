@@ -35,7 +35,7 @@ export function BreathLine({ className }: { className: string }) {
           <stop offset="0.65" style={{ stopColor: 'var(--wave)' }} />
         </linearGradient>
       </defs>
-      <path className="stroke-[3] [stroke-linecap:round] [vector-effect:non-scaling-stroke]" stroke={`url(#${gradient})`} d="M0 70C45 70 55 10 105 10S200 70 300 70C345 70 355 10 405 10S500 70 600 70C645 70 655 10 705 10S800 70 900 70C945 70 955 10 1005 10S1100 70 1200 70" />
+      <path className="stroke-3 [stroke-linecap:round] [vector-effect:non-scaling-stroke]" stroke={`url(#${gradient})`} d="M0 70C45 70 55 10 105 10S200 70 300 70C345 70 355 10 405 10S500 70 600 70C645 70 655 10 705 10S800 70 900 70C945 70 955 10 1005 10S1100 70 1200 70" />
     </svg>
   )
 }

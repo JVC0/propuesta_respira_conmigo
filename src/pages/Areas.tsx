@@ -120,8 +120,8 @@ export function Instalaciones() {
 
       <div className="wrap section-y grid gap-[clamp(2.5rem,6vw,5rem)]">
         {ROOMS.map((r) => (
-          <section key={r.title} className="group grid grid-cols-[repeat(12,minmax(0,1fr))] items-center gap-x-8 gap-y-4 max-md:grid-cols-[minmax(0,1fr)]">
-            <div className="col-span-8 group-even:order-2 max-md:col-span-1 max-md:group-even:order-none">
+          <section key={r.title} className="group grid grid-cols-12 items-center gap-x-8 gap-y-4 max-md:grid-cols-[minmax(0,1fr)]">
+            <div className="col-span-8 group-even:order-2 max-md:col-span-1 max-md:group-even:order-0">
               <Photo src={`/img/${r.photo}.webp`} alt={r.alt} className="aspect-3/2" />
             </div>
             <div className="col-span-4 max-md:col-span-1">

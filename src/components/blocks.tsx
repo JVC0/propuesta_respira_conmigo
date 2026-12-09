@@ -85,7 +85,7 @@ export function ArticleSection({ title, items, text, children }: {
 
 export function ProductStage({ slugs, className = '' }: { slugs: string[]; className?: string }) {
   return (
-    <div className={`wing grid auto-cols-[minmax(0,1fr)] grid-flow-col grid-rows-[minmax(0,1fr)] items-center gap-3 overflow-hidden bg-[#e3f2fa] p-[clamp(1rem,2.5vw,2rem)] ${className}`}>
+    <div className={`wing grid auto-cols-fr grid-flow-col grid-rows-[minmax(0,1fr)] items-center gap-3 overflow-hidden bg-[#e3f2fa] p-[clamp(1rem,2.5vw,2rem)] ${className}`}>
       {slugs.map((slug) => {
         const product = PRODUCTS.find((p) => p.slug === slug)
         return product?.images[0] ? (

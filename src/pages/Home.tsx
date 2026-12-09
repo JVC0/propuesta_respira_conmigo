@@ -73,7 +73,7 @@ export function Home() {
           <h1 className="mb-[clamp(0.75rem,2.2vh,1.75rem)] text-[clamp(2.2rem,min(4.8vw,8vh),4.1rem)] max-md:text-[clamp(1.45rem,7vw,2rem)]">
             Respirar bien lo cambia todo
           </h1>
-          <div className="grid grid-cols-[repeat(2,minmax(0,1fr))] gap-5 max-md:grid-cols-[minmax(0,1fr)] max-md:gap-3 max-md:[@media(max-height:680px)]:gap-2">
+          <div className="grid grid-cols-2 gap-5 max-md:grid-cols-[minmax(0,1fr)] max-md:gap-3 max-md:[@media(max-height:680px)]:gap-2">
             <Door
               area="clinica"
               media={<img className="size-full object-cover object-[50%_35%]" src="/img/consulta-pediatrica.webp" alt="Consulta de la clínica con libélulas y la palabra Respira en la pared" />}
@@ -84,7 +84,7 @@ export function Home() {
             />
             <Door
               area="medicaer"
-              media={<ProductStage className="size-full !rounded-none !p-2 [&_img]:scale-100" slugs={['mascarilla-dreamwear-nasal', 'dreamstation-2-autocpap', 'pari-lc-sprint-sinus-year-pack']} />}
+              media={<ProductStage className="size-full rounded-none! p-2! [&_img]:scale-100" slugs={['mascarilla-dreamwear-nasal', 'dreamstation-2-autocpap', 'pari-lc-sprint-sinus-year-pack']} />}
               name="MedicAer Canarias"
               text="Sueño, CPAP, dispositivos y soluciones respiratorias con asesoramiento."
               action={{ to: '/medicaer', label: 'Conocer MedicAer' }}
@@ -110,7 +110,7 @@ export function Home() {
             <div className="breath-draw max-md:hidden">
               <BreathLine className="h-[clamp(90px,13vw,170px)]" />
             </div>
-            <ul role="list" className="m-0 grid grid-cols-[repeat(4,minmax(0,1fr))] font-display text-[clamp(1.5rem,3.2vw,2.7rem)] text-purple-deep max-md:grid-cols-[minmax(0,1fr)] max-md:border-l-[3px] max-md:border-purple max-md:pl-5 max-md:text-[1.9rem]">
+            <ul role="list" className="m-0 grid grid-cols-4 font-display text-[clamp(1.5rem,3.2vw,2.7rem)] text-purple-deep max-md:grid-cols-[minmax(0,1fr)] max-md:border-l-[3px] max-md:border-purple max-md:pl-5 max-md:text-[1.9rem]">
               {METHOD.map((verb) => <li key={verb} className="pt-3 max-md:py-1">{verb}</li>)}
             </ul>
           </div>
@@ -170,7 +170,7 @@ export function Home() {
             </div>
             <Link className="button button--ghost" to="/la-clinica">Conocer la clínica</Link>
           </div>
-          <ul role="list" className="m-0 grid grid-cols-[repeat(3,minmax(0,1fr))] auto-rows-[clamp(190px,21vw,270px)] gap-3 max-md:grid-cols-[repeat(2,minmax(0,1fr))] max-md:auto-rows-[170px]">
+          <ul role="list" className="m-0 grid grid-cols-3 auto-rows-[clamp(190px,21vw,270px)] gap-3 max-md:grid-cols-2 max-md:auto-rows-[170px]">
             {ROOMS.map((room) => (
               <li key={room.photo} className={`relative overflow-hidden rounded-[28px_6px] ${room.cell}`}>
                 <img className="size-full object-cover" src={`/img/${room.photo}.webp`} alt={room.alt} loading="lazy" />
@@ -228,10 +228,10 @@ export function Home() {
       <section className="section-y" data-area="clinica">
         <div className="wrap grid grid-cols-[1fr_1.25fr] items-start gap-[clamp(2rem,6vw,5rem)] max-md:grid-cols-[minmax(0,1fr)]">
           <h2>Recursos para cuidar tu respiración</h2>
-          <ul role="list" className="m-0 grid grid-cols-[repeat(2,minmax(0,1fr))] gap-x-8 max-sm:grid-cols-[minmax(0,1fr)]">
+          <ul role="list" className="m-0 grid grid-cols-2 gap-x-8 max-sm:grid-cols-[minmax(0,1fr)]">
             {TOPICS.map((topic) => (
               <li key={topic} className="border-b border-line">
-                <Link className="block py-4 font-display text-[1.35rem] leading-[1.25] no-underline hover:underline" to="/recursos">{topic}</Link>
+                <Link className="block py-4 font-display text-[1.35rem] leading-tight no-underline hover:underline" to="/recursos">{topic}</Link>
               </li>
             ))}
           </ul>

@@ -32,7 +32,7 @@ export function Content({ page }: { page: ContentPage }) {
 
       {page.message && !quoteInHead && (
         <div className="wrap pt-[clamp(3rem,6vw,5rem)] pb-4 text-center">
-          <p className={`${messageStyle} mx-auto !max-w-[34ch]`}>{page.message}</p>
+          <p className={`${messageStyle} mx-auto max-w-[34ch]!`}>{page.message}</p>
           <BreathLine className="mx-auto mt-5 h-[44px] max-w-[320px]" />
         </div>
       )}
