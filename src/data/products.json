@@ -1,0 +1,2002 @@
+[
+ {
+  "id": 5531,
+  "slug": "adaptador-para-coche-dreamstation",
+  "name": "Adaptador para coche DreamStation",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "Cable de alimentación continua para usar en el coche para CPAP y BIPAP de Philips Respironics."
+  ],
+  "attributes": [],
+  "price": [
+   50,
+   50
+  ],
+  "images": [
+   "/products/2022-03-adaptador-para-coche-de-cpap-bipap.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1396,
+  "slug": "almohadilla-dreamwear-amara-gel-facial",
+  "name": "Almohadilla DreamWear Amara Gel Facial",
+  "group": "mascarillas",
+  "ficha": null,
+  "description": [],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   80,
+   80
+  ],
+  "images": [
+   "/products/2023-05-nuevo-6.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1409,
+  "slug": "almohadilla-dreamwear-nasal",
+  "name": "Almohadilla DreamWear Nasal",
+  "group": "mascarillas",
+  "ficha": null,
+  "description": [
+   "El diseño de la almohadilla nasal DreamWear se ajusta debajo de la nariz, ofrece un sello eficaz y cómodo con contacto mínimo que no deja marcas rojas."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   39.95,
+   39.95
+  ],
+  "images": [
+   "/products/2023-05-nuevo-1.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1402,
+  "slug": "almohadilla-dreamwear-nasal-full",
+  "name": "Almohadilla DreamWear Nasal Full",
+  "group": "mascarillas",
+  "ficha": null,
+  "description": [
+   "La sensación de no llevar mascarilla.",
+   "Evita la aparición de marcas rojas en la cara, la incomodidad o la irritación en el puente nasal. Fáciles de usar con un armazón modular para todos los tamaños de almohadilla."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   75,
+   75
+  ],
+  "images": [
+   "/products/2019-09-almohadilla-amara-full.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1412,
+  "slug": "almohadilla-dreamwear-nasal-pillow",
+  "name": "Almohadilla DreamWear Nasal Pillow",
+  "group": "mascarillas",
+  "ficha": null,
+  "description": [
+   "El diseño de la almohadilla nasal DreamWear se ajusta debajo de la nariz, ofrece un sello eficaz y cómodo con contacto mínimo que no deja marcas rojas."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   39.95,
+   39.95
+  ],
+  "images": [
+   "/products/2019-09-almohadilla-pillow.webp",
+   "/products/2019-09-almohadillas-dreamwear-pillowsm-y-l-mascarillas-apnea-accesorios.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 5573,
+  "slug": "almohadilla-mascarilla-nasal-wisp-pediatrica",
+  "name": "Almohadilla mascarilla nasal Wisp pediátrica",
+  "group": "mascarillas",
+  "ficha": null,
+  "description": [
+   "Esta mascarilla está diseñada para niños, desde la forma de la estructura hasta la curva de la almohadilla. El corrector de fugas permite ajustar la mascarilla sin retirarla o despertar al niño. Los más pequeños pueden llevarla puesta cómodamente durante su actividad cotidiana."
+  ],
+  "attributes": [],
+  "price": [
+   55.45,
+   55.45
+  ],
+  "images": [
+   "/products/2022-04-almohadilla-mascarilla-nasal-wisp-pediatrica.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1361,
+  "slug": "amara-view-almohadilla",
+  "name": "Amara View Almohadilla",
+  "group": "mascarillas",
+  "ficha": null,
+  "description": [],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   68,
+   68
+  ],
+  "images": [
+   "/products/2019-08-amara-view-almohadilla.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1358,
+  "slug": "amara-view-arnes-estandar",
+  "name": "Amara View Arnés (Estándar)",
+  "group": "recambios",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   42,
+   42
+  ],
+  "images": [
+   "/products/2019-08-amara-view-arnes-estandar.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1365,
+  "slug": "amara-view-tubo-de-liberacion-rapida",
+  "name": "Amara View Tubo de liberación rápida",
+  "group": "recambios",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   32,
+   32
+  ],
+  "images": [
+   "/products/2019-08-amara-view-tubo-de-liberacion-rapida.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6287,
+  "slug": "arnes-amara-full-face-nasobucal",
+  "name": "Arnes Amara Full Face Nasobucal",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "Arnés para cualquiera de las mascarillas Amara de Philips Respironics."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   50,
+   50
+  ],
+  "images": [
+   "/products/2023-10-fixador-m-scara-facial-f5a-bmc.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1343,
+  "slug": "arnes-dreamwear-full-face",
+  "name": "Arnes DreamWear Full Face",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "Arnés de repuesto para la máscara oronasal Philips Respironics DreamWear Full Face que reemplaza del casco ya presente en el embalaje de las máscaras."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   35,
+   35
+  ],
+  "images": [
+   "/products/2023-05-philips-respironics-dreamwear-full-face-arnes.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1405,
+  "slug": "arnes-dreamwear-nasal",
+  "name": "Arnes DreamWear Nasal",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "Este producto es el arnés de reemplazo de la máscara de Philips Respironics DreamWear. Es un componente de sustitución del arnes ya presente con la máscara."
+  ],
+  "attributes": [],
+  "price": [
+   47,
+   47
+  ],
+  "images": [
+   "/products/2019-09-arnes-dreamwear.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5537,
+  "slug": "bateria-dreamstation-auto-cpap-go-viaje",
+  "name": "Batería DreamStation Auto CPAP Go (viaje)",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "El kit de batería de viaje para DreamStation Go incluye todos los componentes necesarios para alimentar el dispositivo Philips Respironics cuando la electricidad normal no está disponible."
+  ],
+  "attributes": [],
+  "price": [
+   389,
+   389
+  ],
+  "images": [
+   "/products/2022-03-bateria-cpap-dreamstation-go.webp",
+   "/products/2022-03-bateria-dreamstation-go-auto-cpap.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1382,
+  "slug": "boquilla-powerbreathe-plus",
+  "name": "Boquilla Powerbreathe plus",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [
+   "Boquilla de recambio para todos los modelos POWERbreathe Plus, POWERbreathe Black, POWERbreathe Pink y el modelo POWERbreathe Medic Plus."
+  ],
+  "attributes": [],
+  "price": [
+   6,
+   6
+  ],
+  "images": [
+   "/products/2019-09-boquilla-pbplus.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6149,
+  "slug": "boquilla-shaker-de-luxe-medic-plus-kids",
+  "name": "Boquilla Shaker de Luxe, Medic Plus, Kids",
+  "group": "secreciones",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   1,
+   1
+  ],
+  "images": [],
+  "status": 1
+ },
+ {
+  "id": 5485,
+  "slug": "circuito-coughassist-adulto-mascarilla-mediana",
+  "name": "Circuito CoughAssist Adulto Mascarilla Mediana",
+  "group": "secreciones",
+  "ficha": null,
+  "description": [
+   "Mascarilla facial sanitaria para adultos indicada para la administración de medicamentos en caso de patologías respiratorias."
+  ],
+  "attributes": [],
+  "price": [
+   24.5,
+   24.5
+  ],
+  "images": [
+   "/products/2021-10-kit-coughassist-690796.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5114,
+  "slug": "circuito-de-cpap-auto-cpap-dreamstation-15-mm",
+  "name": "Circuito de CPAP Auto CPAP DreamStation (15 mm.)",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [],
+  "attributes": [],
+  "price": [
+   32,
+   32
+  ],
+  "images": [
+   "/products/2019-08-tubo-de-cpap-auto-cpap-22-mm.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1344,
+  "slug": "codo-giratorio-dreamwear",
+  "name": "Codo Giratorio Dreamwear",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "Diseño de codo de rápida desconexión con parte superior de cabeza. El codo de rápida desconexión permite al usuario desconectar facilmente la mascarilla del tubo de CPAP, sin quitar la mascarilla. Si se producen cambios de posición durante la noche, la conexión giratoria permitirá que la máscara se mueva con libertad."
+  ],
+  "attributes": [],
+  "price": [
+   34,
+   34
+  ],
+  "images": [
+   "/products/2019-08-codo-giratorio-dreamwear.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1373,
+  "slug": "concentrador-de-oxigeno-bc-ortho-ve3",
+  "name": "Concentrador de oxígeno BC Ortho VE3",
+  "group": "oxigenoterapia",
+  "ficha": null,
+  "description": [
+   "Nuevo Concentrador de Oxígeno BC Ortho VE3, ligero, silencioso y fácil de transportar. Proporciona aire enriquecido en oxígeno aumentando su concentración .",
+   "Los concentradores de oxígeno son dispositivos que proporcionan aire a mayor concentración de oxígeno que el aire atmosférico, lo que se utiliza para personas que tienen baja saturación de oxígeno por insuficiencia respiratoria u otras causas."
+  ],
+  "attributes": [],
+  "price": [
+   890,
+   890
+  ],
+  "images": [
+   "/products/2019-09-thumbnail-12-01-21-bcortho-concentrador-oxigeno-1.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1437,
+  "slug": "crosspatch",
+  "name": "Crosspatch",
+  "group": "secreciones",
+  "ficha": null,
+  "description": [
+   "Parche formado por cintas inelásticas cruzadas, para aplicar sobre la piel. Consulta indicación y forma de uso."
+  ],
+  "attributes": [],
+  "price": [
+   14.3,
+   14.3
+  ],
+  "images": [
+   "/products/2019-09-crosspatch.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6223,
+  "slug": "dreamstation-2-autocpap",
+  "name": "Dreamstation 2 AUTOCPAP",
+  "group": "equipos",
+  "ficha": "autocpap",
+  "description": [
+   "Lleva contigo tu dispositivo DreamStation 2 Auto CPAP de Philips donde quieras.",
+   "CARACTERÍSTICAS",
+   "Aplicaciones",
+   "Tratamiento de la apnea del sueño, para asistencia domiciliaria",
+   "Modo de funcionamiento",
+   "Auto PPC",
+   "Tipo de paciente",
+   "Adulto",
+   "Otras características",
+   "Con humidificador incorporado.",
+   "Especificaciones",
+   "Modos de la máquina: CPAP, CPAP automático",
+   "Marca/Fabricante: Philips Respironics (fabricado en EE. UU.)",
+   "Peso sin fuente de alimentación: 2,3 lb, con potencia: 2,94 lb",
+   "Dimensiones: 10,11\" L x 6,24\" W x 3,34\" H",
+   "Módem Bluetooth y celular: incorporado",
+   "Garantía – Garantía del fabricante de 3 años",
+   "Humidificación – Tubo de humidificación adaptable",
+   "Capacidad humidificador: 325ml",
+   "Tubo estándar PR15. Opcional para usar con tubo calentado HT15 o tubo calentado microflexible de 12 mm (se vende por separado)",
+   "Control del dispositivo: pantalla táctil a color",
+   "Alivio de presión flexible: apagado, 1, 2, 3",
+   "Tiempo de rampa adicional: 15 minutos, 30 minutos, 45 minutos",
+   "Presión inicial de rampa: 4, 5, 6, 7, 8, 9, 10 cm H2O o sin alivio de la exhalación: varios rangos de presión FLEX: 4-20 cm/H2O",
+   "Compensación de altitud: Automático",
+   "Filtros automáticos: 1 polen reutilizable; 1 filtro ultrafino desechable instalado.",
+   "Humidificador frío Passover –",
+   "Voltaje disponible: 100-240 VCA, 50/60 Hz, 1,0-2,0 A",
+   "Dimensiones: 256,8 mm de largox158,5mm de anchox84,8 mm de alto",
+   "Peso: 1040g (sin fuente de alimentación y depósito de agua vacío) y 1336g (con fuente de alimentación y depósito de agua vacío)"
+  ],
+  "attributes": [],
+  "price": [
+   830,
+   830
+  ],
+  "images": [
+   "/products/2023-09-c5e3e2cd-9e97-4151-ad13-cf514decd4e1.webp",
+   "/products/2023-09-b474411e-f3fc-4a8e-86b4-1085944916ab.webp",
+   "/products/2023-09-60163dd1ab864f5d8a77acaf00f7d92c.webp",
+   "/products/2023-09-6105dc42-3165-41da-84ba-b96730825a38.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1384,
+  "slug": "dreamstation-auto-cpap",
+  "name": "DreamStation Auto CPAP",
+  "group": "equipos",
+  "ficha": "autocpap",
+  "description": [
+   "El dispositivo para la terapia de presión positiva durante la noche (PAP) DreamStation CPAP PRO de Philips Respironics está diseñado para hacer que el sueño sea lo más fácil y cómodo posible, exactamente como debería ser normalmente. Conectando los pacientes a un equipo de apoyo, los dispositivos DreamStation permiten al usuario de entregarse a la terapia con confianza, y de permitir que el equipo de apoyo de prácticar una gestión eficiente y eficaz del paciente.",
+   "Cuenta con un diseño elegante en color blanco destacando al Auto CPAP DreamStation por su facilidad de transporte al ser muy ligero y pequeño.",
+   "El Auto CPAP DreamStation se compone de las siguientes características funcionales y especificaciones técnicas:",
+   "Dos nuevos tipos de terapia:Conexión inalámbrica por Bluetooh, 3G y Wifi. Junto con la aplicación DreamMapper instalada previamente en un dispositivo móvil, se puede emparejar al Auto CPAP DreamStation para almacenar los datos en la nube. Esto es útil para aquellos pacientes que necesitan un seguimiento de la terapia por parte de su médico.",
+   "Auto-trial administra la terapia en modo Auto-CPAP durante un número determinado de días (para uso clínico).",
+   "EZ-Start permite al paciente hacer ajustes personalizados de la presión, ayudando a aclimatarse poco a poco a la terapia en modo CPAP.",
+   "El equipo se controla a través de la pantalla luminosa a color siendo muy fácil de usar gracias a la rueda giratoria que da acceso a un menú muy intuitivo.",
+   "Seguimiento de la terapia realizada por el propio paciente. Cada mañana el Auto CPAP DreamStation muestra un resumen de los progresos conseguidos con el fin de motivar al paciente a seguir con la terapia. La información se mostrará en la pantalla, en donde se informará de las horas de sueño y de un resumen de los últimos días.",
+   "Capacidad de almacenamiento de datos de 1 año en la tarjeta Sd y de 6 meses en la memoria interna. El equipo también proporciona lecturas al paciente de los datos recogidos durante 1 día, 7 días y 30 días.",
+   "Comprobación del ajuste de la mascarilla. Sirve para medir la cantidad de fuga y comprobar el ajuste óptimo de la mascarilla antes de iniciar la terapia.",
+   "Medidas: 15,7 cm. largo x 19,3 cm. ancho x 8,4 cm. alto.",
+   "Peso: 1.33 kg.",
+   "Fuente de alimentación de 80W (12V, 6,67A).",
+   "Presión automática de tratamiento de 4 a 20 cmH2O.",
+   "Rampa ajustable de 0 a 45 minutos, para una mayor facilidad a la hora de dormir sin una presión excesiva.",
+   "Compensación automática de la presión según altitud."
+  ],
+  "attributes": [],
+  "price": [
+   899,
+   899
+  ],
+  "images": [
+   "/products/2019-09-2.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6530,
+  "slug": "dreamstation-auto-cpap-go-viaje",
+  "name": "DreamStation Auto CPAP Go (viaje)",
+  "group": "equipos",
+  "ficha": "autocpap",
+  "description": [
+   "En Medicaer Canarias, somos conscientes de que la apnea del sueño te sigue allá donde vayas, y entendemos que un sueño profundo y tranquilo es algo indispensable para ti. Por eso el dispositivo de PAP DreamStation Go Travel es un compañero de viaje indispensable, y pesa menos de un kilo."
+  ],
+  "attributes": [],
+  "price": [
+   980,
+   980
+  ],
+  "images": [
+   "/products/2023-06-auto-cpap-go-viaje.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 6369,
+  "slug": "dreamstation-autocpap",
+  "name": "DreamStation AUTOCPAP",
+  "group": "equipos",
+  "ficha": "autocpap",
+  "description": [
+   [
+    "Diseño estilizado, elegante y de bajo perfil basado en los comentarios de los usuarios",
+    "Pantalla a color con un sistema de navegación mediante iconos",
+    "EZ-Start te ayuda a ajustar el tratamiento",
+    "Diagnósticos remotos",
+    "Amplia selección de opciones de opciones inalámbricas",
+    "Sistema de recordatorios y alertas de mantenimiento cada 30 días",
+    "Disponible en Auto CPAP, CPAP Pro y CPAP"
+   ]
+  ],
+  "attributes": [],
+  "price": [
+   640,
+   640
+  ],
+  "images": [
+   "/products/2019-09-dreamstation-cpap.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1385,
+  "slug": "dreamstation-cpap",
+  "name": "DreamStation CPAP",
+  "group": "equipos",
+  "ficha": null,
+  "description": [
+   "El CPAP DreamStation pertenece a la nueva gama de CPAP de Philips Respironics, que ha sido diseñado para que los pacientes se adapten de forma más rápida y fácil a la terapia.",
+   "Cuenta con un diseño elegante en color blanco haciendo destacar CPAP DreamStation por su facilidad de transporte al ser muy ligero y pequeño.",
+   "El CPAP DreamStation se compone de las siguientes características funcionales y especificaciones técnicas:",
+   "Nueva función de terapia EZ-Start que permite que el propio paciente pueda hacer ajustes personalizados de la presión, ayudando a aclimatarse poco a poco a la terapia en modo CPAP.",
+   "Conexión inalámbrica por Bluetooh®, 3G y Wifi (ver disponibilidad según el país). Junto con la aplicación DreamMapper instalada previamente en un dispositivo móvil, se puede emparejar al CPAP DreamStation Pro para almacenar los datos en la nube. Esto es útil para aquellos pacientes que necesitan un seguimiento de la terapia por parte de su médico.",
+   "El equipo se controla a través de la pantalla luminosa a color siendo muy fácil de usar gracias a la rueda giratoria que da acceso a un menú muy intuitivo.",
+   "Seguimiento de la terapia realizada por el propio paciente. Cada mañana el CPAP DreamStation Pro muestra un resumen de los progresos conseguidos con el fin de motivar al paciente a seguir con la terapia. La información se mostrará en la pantalla, en donde se informará de las horas de sueño y de un resumes de los últimos días.",
+   "Capacidad de almacenamiento de datos de 1 año en la tarjeta Sd y de 6 meses en la memoria interna. El equipo también proporciona lecturas al paciente de los datos recogidos durante 1 día, 7 días y 30 días.",
+   "Comprobación del ajuste de la mascarilla. Sirve para medir la cantidad de fuga y comprobar el ajuste óptimo de la mascarilla antes de iniciar la terapia.",
+   "Medidas: 15,7 cm. largo x 19,3 cm. ancho x 8,4 cm. alto.",
+   "Peso: 1.33 kg.",
+   "Fuente de alimentación de 80W (12V, 6,67A).",
+   "Presión automática de tratamiento de 4 a 20 cmH2O.",
+   "Rampa ajustable de 0 a 45 minutos, para una mayor facilidad a la hora de dormir sin una presión excesiva.",
+   "Compensación automática de la presión según altitud."
+  ],
+  "attributes": [],
+  "price": [
+   790,
+   790
+  ],
+  "images": [
+   "/products/2019-09-3.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1421,
+  "slug": "dreamwear-armazon-nasal-s-m-l",
+  "name": "DreamWear Armazon Nasal S,M,L",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "La mascarilla nasal DreamWear es una máscara innovadora que revoluciona la estructura clásica con una almohadilla nasal colocada debajo de la nariz combinada con una estructura hueca, a través de la que pasa el flujo de aire."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   40,
+   40
+  ],
+  "images": [
+   "/products/2019-08-dreamwear-armazon.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1342,
+  "slug": "dreamwear-fundas-de-tela",
+  "name": "DreamWear Fundas de Tela",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "Fundas de tela para la mascarilla DreamWear."
+  ],
+  "attributes": [],
+  "price": [
+   10,
+   10
+  ],
+  "images": [
+   "/products/2019-08-dreamwear-fundas-de-tela.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6066,
+  "slug": "ex1-emt-alta-resistencia-55-220-cmh2o",
+  "name": "EX1-EMT Alta Resistencia (55-220 cmH2O)",
+  "group": "entrenamiento",
+  "ficha": "ex1",
+  "description": [
+   "Recomendado para:",
+   [
+    "Atletas profesionales al más alto nivel de competición para mejorar la resistencia respiratoria.",
+    "Levantadores de pesas y apneístas profesionales para mejorar su rendimiento.",
+    "Personal del servicio militar para mejorar la tolerancia al agotamiento.",
+    "Cantantes y músicos de viento para aumentar la estabilidad respiratoria y desarrollar un flujo constante de aire con potencia y fuerza."
+   ]
+  ],
+  "attributes": [],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2023-06-ex1-emt-alta-resistenci-2.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6064,
+  "slug": "ex1-emt-baja-resistencia-10-80-cmh2o",
+  "name": "EX1-EMT Baja Resistencia (10-80 cmH2O)",
+  "group": "entrenamiento",
+  "ficha": "ex1",
+  "description": [
+   "Recomendado para:",
+   [
+    "Problemas de salud que dificultan la espiración.",
+    "Dificultad para toser, tragar y hablar.",
+    "Intérpretes para mejorar la fuerza vocal y musical.",
+    "Mejora la estabilidad, la resistencia y la potencia de la voz."
+   ]
+  ],
+  "attributes": [],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2023-06-ex1-emt-baja-resistencia-2.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6065,
+  "slug": "ex1-emt-media-resistencia-35-175-cmh2o",
+  "name": "EX1-EMT Media Resistencia (35-175 cmH2O)",
+  "group": "entrenamiento",
+  "ficha": "ex1",
+  "description": [
+   "Recomendado para:",
+   [
+    "Atletas aficionados para optimizar su técnica respiratoria, rendimiento deportivo y recuperación.",
+    "Músicos de viento para mejorar el soporte y el control de la respiración.",
+    "Cantantes para mejorar la gestión de la respiración y conseguir un suministro de aire más prolongado, mayor estabilidad y agilidad.",
+    "Problemas respiratorios, como dificultad para respirar debida a la obesidad o al deterioro de las funciones a una edad avanzada"
+   ]
+  ],
+  "attributes": [],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2023-06-ex1-emt-media-resistencia-2.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6063,
+  "slug": "ex1-emt-medic-10-80-cmh2o",
+  "name": "EX1-EMT Medic (10-80 cmH2O)",
+  "group": "entrenamiento",
+  "ficha": "ex1",
+  "description": [
+   "Recomendado para personas con:",
+   [
+    "Apnea de sueño",
+    "Bronquitis crónica",
+    "ELA",
+    "Parkinson",
+    "Traqueotomía/UCI",
+    "Lesión medular"
+   ]
+  ],
+  "attributes": [],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2023-06-ex1-emt-medic-2.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1338,
+  "slug": "filtro-30-dias-dreamstation-go-viaje-6-unidades",
+  "name": "Filtro 30 días DreamStation Go (viaje) 6 unidades",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [
+   "Filtro desechable de 30 días para DreamStation Go."
+  ],
+  "attributes": [],
+  "price": [
+   27.12,
+   27.12
+  ],
+  "images": [
+   "/products/2019-09-desechable-30dias.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 7004,
+  "slug": "filtro-antipolen-reutilizable-para-dreamstation-2",
+  "name": "Filtro antipolen reutilizable para Dreamstation 2",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [],
+  "attributes": [],
+  "price": [
+   7.5,
+   7.5
+  ],
+  "images": [
+   "/products/2025-02-filtro.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1381,
+  "slug": "filtro-antiviral-powerbreathe",
+  "name": "Filtro Antiviral Powerbreathe",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [
+   "El Filtro POWERbreathe es un filtro de un solo uso y se recomienda para cuando más de una persona utiliza el mismo POWERbreathe. Si se utiliza junto con un modelo de la serie-K, es necesario el POWERbreathe Spacer.",
+   "Material: Cuerpo de poliproleno. Material de filtro electrostático."
+  ],
+  "attributes": [],
+  "price": [
+   3,
+   3
+  ],
+  "images": [
+   "/products/2019-09-filtro-antiviral-powerbreathe.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 7006,
+  "slug": "filtro-dreamstation-ultrafino",
+  "name": "Filtro DreamStation Ultrafino",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [],
+  "attributes": [],
+  "price": [
+   9.9,
+   9.9
+  ],
+  "images": [
+   "/products/2025-02-filtros.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1336,
+  "slug": "filtro-polen-ultrafino-1-unidad",
+  "name": "Filtro polen ultrafino (1 unidad)",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [
+   "Filtro antipolen para DreamStation."
+  ],
+  "attributes": [
+   {
+    "label": "Unidades",
+    "values": [
+     "1 ud.",
+     "6 uds."
+    ]
+   }
+  ],
+  "price": [
+   4,
+   4
+  ],
+  "images": [
+   "/products/2019-09-filtro-polen-para-cpap-dreamstation.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1335,
+  "slug": "filtro-polen-ultrafino-2-unidades",
+  "name": "Filtro polen ultrafino (2 unidades)",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [],
+  "attributes": [],
+  "price": [
+   7.9,
+   7.9
+  ],
+  "images": [
+   "/products/2019-09-filtros.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1333,
+  "slug": "filtro-reutilizable-cpap-y-autocpap-dreamstation",
+  "name": "Filtro reutilizable CPAP y AUTOCPAP DreamStation",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [
+   "Filtro anti polen reutilizable para DreamStation Go."
+  ],
+  "attributes": [],
+  "price": [
+   7.5,
+   7.5
+  ],
+  "images": [
+   "/products/2019-08-filtro-antipolen-reutilizable-dreamstation.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1325,
+  "slug": "filtros-para-nebulizador-nebualdo",
+  "name": "Filtros para Nebulizador Nebualdo",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Filtros de repuesto para el Nebulizador Nebualdo."
+  ],
+  "attributes": [],
+  "price": [
+   5.9,
+   5.9
+  ],
+  "images": [
+   "/products/2019-09-nebualdo-filtros-nebulizador-2-uds-510x510-1.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5540,
+  "slug": "filtros-polen-reutilizable-dreamstation-go-viaje-2-unidades",
+  "name": "Filtros Polen reutilizable DreamStation Go (viaje) 2 unidades",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [
+   "Los filtros de repuesto reutilizables de Philips ayudan a limpiar el aire que respira atrapando el polvo, el polen, las esporas de moho, la descamación de origen animal, entre otros, con un 88% de eficacia a 7-10 micras. Todos los productos comercializados por Philips Respironics cumplen con la legislación vigente"
+  ],
+  "attributes": [],
+  "price": [
+   32.4,
+   32.4
+  ],
+  "images": [
+   "/products/2022-03-filtros-polen-reutilizable-dsgo-1-e1648484567444.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1427,
+  "slug": "filtros-polen-ultrafino-6-unidades",
+  "name": "Filtros polen ultrafino (6 unidades)",
+  "group": "recambios",
+  "ficha": "filtros",
+  "description": [],
+  "attributes": [],
+  "price": [
+   15.6,
+   15.6
+  ],
+  "images": [
+   "/products/2019-09-filttro-pack-5-unidades.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5835,
+  "slug": "flow-ball-ultra",
+  "name": "Flow Ball Ultra",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [
+   "Dispositivo para ejercicios de espiración, con dos orificios y dos bolas que permiten ocho resistencias y un control visual de la respiración."
+  ],
+  "attributes": [],
+  "price": [
+   12,
+   12
+  ],
+  "images": [
+   "/products/2023-05-flow-ball-ultra-blue.webp",
+   "/products/2023-05-img-20230422-113228-1.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5543,
+  "slug": "flow-ball",
+  "name": "Flow-Ball",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [
+   "Equipo para ejercicios respiratorios",
+   [
+    "Tonifica y ejercita los músculos respiratorios.",
+    "Aumenta el control y la estabilidad de la respiración.",
+    "Especialmente útil para músicos de cualquier edad."
+   ]
+  ],
+  "attributes": [],
+  "price": [
+   12,
+   12
+  ],
+  "images": [
+   "/products/2022-03-flow-ball.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6196,
+  "slug": "fuente-de-alimentacion-dreamstation",
+  "name": "Fuente de alimentación DreamStation",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "Fuente de alimentación para CPAP y BIPAP de Philips Respironics."
+  ],
+  "attributes": [],
+  "price": [
+   40,
+   40
+  ],
+  "images": [
+   "/products/2023-07-img-20230706-wa0000.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1425,
+  "slug": "gafas-nasales",
+  "name": "Gafas nasales",
+  "group": "oxigenoterapia",
+  "ficha": null,
+  "description": [
+   "La cánula nasal o gafa nasal es un tubo de plástico que se coloca tras los oídos del paciente, con dos pequeñas puntas en el tubo que se insertan en la nariz. Este dispositivo se utiliza para administrar un alto flujo de oxígeno a un paciente respirando con problemas menores."
+  ],
+  "attributes": [],
+  "price": [
+   1.5,
+   1.5
+  ],
+  "images": [
+   "/products/2019-09-gafas-nasales.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1354,
+  "slug": "humidificador-para-dreamstation",
+  "name": "Humidificador para DreamStation",
+  "group": "recambios",
+  "ficha": null,
+  "description": [
+   "El Humidificador DreamStation pertenece a la nueva gama de CPAP de Philips Respironics, que ha sido diseñado para que los pacientes se adapten de forma más rápida y fácil a la terapia."
+  ],
+  "attributes": [],
+  "price": [
+   215,
+   215
+  ],
+  "images": [
+   "/products/2019-08-humidificador-para-dreamstation.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6211,
+  "slug": "incentivador-volumetrico-3000-ml-y-5000-ml",
+  "name": "Incentivador Volumétrico 3000 ml y 5000 ml",
+  "group": "secreciones",
+  "ficha": null,
+  "description": [
+   "Incentivador respiratorio volumétrico para ejercicios de inspiración, disponible en 3000 ml y 5000 ml. Consulta indicación y pauta de uso."
+  ],
+  "attributes": [
+   {
+    "label": "Incentivador",
+    "values": [
+     "5000ml",
+     "3000ml"
+    ]
+   }
+  ],
+  "price": [
+   16,
+   16
+  ],
+  "images": [
+   "/products/2023-08-incentivador-volumetrico-img.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5496,
+  "slug": "mascarilla-mariquita-0-2-anos",
+  "name": "Mascarilla \"Mariquita\" (0 - 2 años)",
+  "group": "camaras",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   7.94,
+   7.94
+  ],
+  "images": [
+   "/products/2021-10-lady-bug.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1433,
+  "slug": "mascarilla-rana-2-anos",
+  "name": "Mascarilla \"Rana\" (+ 2 años)",
+  "group": "camaras",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   7.94,
+   7.94
+  ],
+  "images": [
+   "/products/2019-09-frog.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5181,
+  "slug": "mascarilla-dreamwear-full-face",
+  "name": "Mascarilla DreamWear Full Face",
+  "group": "mascarillas",
+  "ficha": "mascarillas",
+  "description": [
+   "La sensación de no llevar mascarilla.",
+   "Con la libertad y la comodidad de Dreamwear Full Face, podrá dormir como desee."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   150,
+   150
+  ],
+  "images": [
+   "/products/2019-09-dreamwear-full.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5177,
+  "slug": "mascarilla-dreamwear-nasal",
+  "name": "Mascarilla DreamWear Nasal",
+  "group": "mascarillas",
+  "ficha": "mascarillas",
+  "description": [],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   135,
+   135
+  ],
+  "images": [
+   "/products/2020-09-mascarilla-cpap-dreamwear-nasal-1.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5479,
+  "slug": "mascarilla-nasal-dreamwear-gel-pillows",
+  "name": "Mascarilla Nasal DreamWear Gel Pillows",
+  "group": "mascarillas",
+  "ficha": "mascarillas",
+  "description": [
+   "La mascarilla DreamWear Gel Pillows con casco CPG es una máscara alternativa al modelo DreamWear estándar, que combina la estructura innovadora diseñada por Philips Respironics con las almohadillas nasales más clásicas, modeladas en gel para mayor comodidad. La máscara está disponible en diferentes configuraciones para permitir que se adapte mejor a una amplia gama de usuarios."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   130,
+   130
+  ],
+  "images": [
+   "/products/2021-09-mascarilla-nasal-dreamwear-gel-pillows-philips-respironics-min.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1389,
+  "slug": "mascarilla-nasal-nuance-pro-gel-pillow",
+  "name": "Mascarilla Nasal Nuance Pro Gel Pillow",
+  "group": "mascarillas",
+  "ficha": "mascarillas",
+  "description": [
+   "La Nueva Máscara nasal para CPAP Philips Respironics Nuance, con arnés.",
+   "Esta máscara se ha diseñado específicamente para aquellos que quieren tener el menor contacto posible en la piel. Este contacto se reduce a las solas almohadillas nasales, que se insertan en las fosas nasales por unos pocos milímetros, y al arnés, ya reducido tanto como sea posible de tamaño.",
+   "Nuance es actualmente la máscara más moderna de la categoría de \"contacto mínimo\". Las almohadillas nasales son la única parte de la máscara hechas en gel, mientras el resto de la estructura está hecha de tela, con una diseño antideslizante y que permite el menor número posible de ajustes para que sea mas práctica."
+  ],
+  "attributes": [],
+  "price": [
+   150,
+   150
+  ],
+  "images": [
+   "/products/2019-09-nuance-pro-gel.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1393,
+  "slug": "mascarilla-nasobucal-amara-gel",
+  "name": "Mascarilla Nasobucal Amara Gel",
+  "group": "mascarillas",
+  "ficha": "mascarillas",
+  "description": [
+   "Mascarilla oronasal de gel. Almohadilla compatible con el frame de amara silicona.",
+   "Ligera y con autosellado",
+   "Ajuste frontal de 10 posiciones",
+   "Diseño modular con un único frame al que se adaptan los 4 tamaños de almohadilla con un solo click.",
+   "Completamente transparente y perfectamente diseñada para el óptimo reparto del mínimo número de puntos de apoyo.",
+   "Sólo consta de 4 piezas para una máxima sencillez para el paciente."
+  ],
+  "attributes": [
+   {
+    "label": "Talla",
+    "values": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "price": [
+   160,
+   160
+  ],
+  "images": [
+   "/products/2019-09-amara-gel-nasobucal-mascarilla.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1323,
+  "slug": "mascarilla-pediatrica-nebulizador-nebualdo-adulto-pediatrica",
+  "name": "Mascarilla Pediátrica Nebulizador Nebualdo Adulto / Pediátrica",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Mascarilla pediátrica para el Nebulizador Nebualdo."
+  ],
+  "attributes": [
+   {
+    "label": "Adulto / Pediátrica",
+    "values": [
+     "Adulto",
+     "Pediátrica"
+    ]
+   }
+  ],
+  "price": [
+   7.8,
+   7.8
+  ],
+  "images": [
+   "/products/2019-09-thumbnail-mascarilla-nebulizador.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5560,
+  "slug": "muconeb-solucion-salina-hipertonica",
+  "name": "Muconeb Solución Salina Hipertónica",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Muconeb ampollas para nebulización, es un medicamento indicado para tratar problemas en las vías respiratorias, como resequedad, exceso de mucosidad, entre otros. Es una solución salina hipertónica."
+  ],
+  "attributes": [
+   {
+    "label": "Porcentaje",
+    "values": [
+     "3%",
+     "6%"
+    ]
+   }
+  ],
+  "price": [
+   8.5,
+   9.5
+  ],
+  "images": [
+   "/products/2022-04-muconeb.webp",
+   "/products/2022-04-muconeb-3.webp",
+   "/products/2022-04-muconeb-6.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1324,
+  "slug": "nebulizador-rf7-dual-aplicador-bucal-para-nebulizador-nebualdo",
+  "name": "Nebulizador RF7 Dual + Aplicador bucal para Nebulizador Nebualdo",
+  "group": "nasal",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   8.9,
+   8.9
+  ],
+  "images": [
+   "/products/2019-09-thumbnail-descarga.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1315,
+  "slug": "pari-lc-sprint-infantil-nebulizador-sin-conexion-de-tubo",
+  "name": "Pari LC Sprint infantil Nebulizador (Sin conexión de tubo)",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Nebulizador PARI infantil, máxima precisión, adaptable, preciso y diseñado para cumplir los requisitos más exigentes. (Sin conexión de tubo)."
+  ],
+  "attributes": [],
+  "price": [
+   24.9,
+   24.9
+  ],
+  "images": [
+   "/products/2019-08-pari-lc-sprint-nebulizador203.webp"
+  ],
+  "status": 0
+ },
+ {
+  "id": 1314,
+  "slug": "pari-lc-sprint-infantil-nebulizador-conexion-de-tubo",
+  "name": "Pari LC Sprint infantil Nebulizador + Conexión de tubo",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Nebulizador PARI infantil, máxima precisión, adaptable, preciso y diseñado para cumplir los requisitos más exigentes. (Con conexión de tubo)"
+  ],
+  "attributes": [],
+  "price": [
+   27.3,
+   27.3
+  ],
+  "images": [
+   "/products/2019-08-pari-lc-sprint-nebulizador202.webp"
+  ],
+  "status": 0
+ },
+ {
+  "id": 1313,
+  "slug": "pari-lc-sprint-nebuliser-sin-conexion-de-tubo",
+  "name": "Pari LC Sprint Nebuliser (Sin conexión de tubo)",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Los nebulizadores reutilizables PARI son en los que más confían las farmacéuticas y los más utilizados para ensayos clínicos. El nebulizador reutilizable PARI LC® Sprint es la adición más rápida a la familia PARI de nebulizadores reutilizables, mejorados para la respiración. Este modelo tiene un diseño ergonómico para su fácil utilización. (Sin conexión de tubo)."
+  ],
+  "attributes": [],
+  "price": [
+   24.9,
+   24.9
+  ],
+  "images": [
+   "/products/2019-08-pari-lc-sprint-nebulizador201.webp"
+  ],
+  "status": 0
+ },
+ {
+  "id": 1312,
+  "slug": "pari-lc-sprint-nebuliser-conexion-de-tubo",
+  "name": "Pari LC Sprint Nebuliser + Conexión de tubo",
+  "group": "nasal",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   37.5,
+   37.5
+  ],
+  "images": [
+   "/products/2019-08-pari-lc-sprint-nebulizador.webp"
+  ],
+  "status": 0
+ },
+ {
+  "id": 1426,
+  "slug": "pari-lc-sprint-sinus-year-pack",
+  "name": "Pari LC Sprint Sinus Year Pack",
+  "group": "nasal",
+  "ficha": "sinus",
+  "description": [
+   "En el tratamiento de la sinusitis la terapia inhalada cobra enorme importancia. Además de los beneficios conocidos de la aerosolterapia, PARI SINUS",
+   "ofrece un avanzado sistema de administración pulsátil del aerosol que deposita",
+   "el principio activo en los senos paranasales. Las partículas de aerosol son transportadas más fácilmente a través del ostium hasta los senos paranasales que los",
+   "aerosoles convencionales dando lugar a que la medicación alcance los lugares idóneos para su tratamiento."
+  ],
+  "attributes": [],
+  "price": [
+   43.25,
+   43.25
+  ],
+  "images": [
+   "/products/2019-09-pari-lc-sprint-sinus-year-pack.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1317,
+  "slug": "pari-lc-sprint-star-nebuliser-sin-conexion-de-tubo",
+  "name": "Pari LC Sprint Star Nebuliser (Sin conexión de tubo)",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Los nebulizadores reutilizables PARI son en los que más confían las farmacéuticas y los más utilizados para ensayos clínicos. El nebulizador reutilizable PARI LC® Sprint es la adición más rápida a la familia PARI de nebulizadores reutilizables, mejorados para la respiración. Este modelo tiene un diseño ergonómico para su fácil utilización. (Sin conexión de tubo)."
+  ],
+  "attributes": [],
+  "price": [
+   24.9,
+   24.9
+  ],
+  "images": [
+   "/products/2019-08-pari-lc-sprint-nebulizador205.webp"
+  ],
+  "status": 0
+ },
+ {
+  "id": 5788,
+  "slug": "pari-montesol-irrigador-solucion-nasal-con-dexpanthenol",
+  "name": "Pari Montesol Irrigador + Solución Nasal con Dexpanthenol",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Irrigador nasal PARI Montesol con solución salina y dexpantenol, para el lavado y la higiene de la nariz."
+  ],
+  "attributes": [],
+  "price": [
+   16.8,
+   16.8
+  ],
+  "images": [
+   "/products/2022-11-black-friday.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1307,
+  "slug": "pari-montesol-nasal-solucion-con-dexpanthenol",
+  "name": "Pari Montesol Nasal Solución con Dexpanthenol",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Limpia y protege gracias a las sales de Bad Reichenhall junto con el dexpantenol. Dispensa automáticamente una solución de lavado nasal perfectamente mezclada para usted en todo momento.",
+   "Aplicación: 1 o 2 veces al día",
+   "Indicaciones:",
+   [
+    "Rinitis y resfriados",
+    "Sequedad nasal",
+    "Congestión nasal"
+   ]
+  ],
+  "attributes": [],
+  "price": [
+   16.8,
+   16.8
+  ],
+  "images": [
+   "/products/2019-08-pari-montesol-nasal-ninse.webp",
+   "/products/2019-09-177g1020-pari-montesol-nasal-douche-nasal-rinse.webp"
+  ],
+  "status": -1
+ },
+ {
+  "id": 1438,
+  "slug": "pastillas-desinfectantes",
+  "name": "Pastillas Desinfectantes",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   8.25,
+   8.25
+  ],
+  "images": [
+   "/products/2019-09-powerbreathe-pastillas-de-limpieza.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1434,
+  "slug": "pieza-bucal-vortex-con-valvula",
+  "name": "Pieza bucal Vortex con válvula",
+  "group": "camaras",
+  "ficha": null,
+  "description": [
+   "Pieza bucal Vortex con válvula para inhalocámara Vortex."
+  ],
+  "attributes": [],
+  "price": [
+   5.9,
+   5.9
+  ],
+  "images": [
+   "/products/2022-09-bocais-p-camara-expansora-vortex-cx10.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1380,
+  "slug": "power-breathe-medic-plus",
+  "name": "Power Breathe Medic Plus",
+  "group": "entrenamiento",
+  "ficha": "medicplus",
+  "description": [
+   "De fácil utilización, puede ser usado por personas de todas las edades y condiciones físicas, con el objetivo de mejorar la respiración.",
+   "La realización de 30 respiraciones dos veces al día es suficiente para dinamizar, reforzar y potenciar la musculatura inspiratoria. Tras unos días de utilización ya es posible objetivar los beneficios que trae consigo y, al cabo de 4 semanas, la capacidad pulmonar habrá aumentado. La serie PLUS incorpora además: boquilla antibacteriana, diseño ergonómico, indicador del nivel de resistencia, presilla ergonómica para la nariz, mecanismo de carga y resistencia integrado y calibrado.",
+   "Plus Medic: diseñado específicamente para el tratamiento y rehabilitación del COPD, asma y problemas cardíacos. Incluye una pequeña bola de poliestireno para trabajar con resistencias mínimas. Está probado clínicamente que el uso de este aparato mejora los síntomas, la tolerancia al ejercicio y la calidad de vida en las principales afecciones respiratorias crónicas. No implica la toma de medicación por lo que no tiene efectos adversos o contraindicaciones."
+  ],
+  "attributes": [],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2021-09-nuevo-5.webp",
+   "/products/2020-07-plus-medic-rango-resistencia-3-pl.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1378,
+  "slug": "powerbreathe-serie-plus-competicion",
+  "name": "Powerbreathe Serie Plus Competicion",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [
+   "Dispositivo de entrenamiento de la musculatura inspiratoria, orientado a deportistas de competición. La carga debe adaptarse a la valoración individual."
+  ],
+  "attributes": [
+   {
+    "label": "Power Breathe Series",
+    "values": [
+     "Negro",
+     "Rojo",
+     "Rosa"
+    ]
+   }
+  ],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2023-06-1.webp",
+   "/products/2020-07-plus-competicion-rango-resistencia-pl-2.webp",
+   "/products/2023-06-nuevo-1.webp",
+   "/products/2023-06-3.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5100,
+  "slug": "powerbreathe-serie-plus-deporte",
+  "name": "Powerbreathe Serie Plus Deporte",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [
+   "Dispositivo de entrenamiento de la musculatura inspiratoria, orientado a personas deportistas. La carga debe adaptarse a la valoración individual."
+  ],
+  "attributes": [
+   {
+    "label": "Power Breathe Series",
+    "values": [
+     "Azul",
+     "Negro",
+     "Rosa"
+    ]
+   }
+  ],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2023-06-nuevo.webp",
+   "/products/2020-07-plus-deporte-rango-resistencia-3-pl2-1.webp",
+   "/products/2023-06-1.webp",
+   "/products/2023-06-3.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1379,
+  "slug": "powerbreathe-serie-plus-salud",
+  "name": "Powerbreathe Serie Plus Salud",
+  "group": "entrenamiento",
+  "ficha": null,
+  "description": [
+   "Dispositivo de entrenamiento de la musculatura inspiratoria, de la serie Salud. La carga debe adaptarse a la valoración individual."
+  ],
+  "attributes": [
+   {
+    "label": "Power Breathe Series",
+    "values": [
+     "Negro",
+     "Rosa",
+     "Verde"
+    ]
+   }
+  ],
+  "price": [
+   79.95,
+   79.95
+  ],
+  "images": [
+   "/products/2023-06-2.webp",
+   "/products/2020-07-plus-salud-rango-resistencia-2-pl-b.webp",
+   "/products/2023-06-1.webp",
+   "/products/2023-06-3.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6324,
+  "slug": "probactis-rinopas",
+  "name": "Probactis Rinopas®",
+  "group": "otros",
+  "ficha": null,
+  "description": [
+   "Complemento probiótico con Lactobacillus paracasei y vitamina D, en envase de 30 pastillas para chupar. Puede contener trazas de gluten o soja. Consulta con tu profesional sanitario."
+  ],
+  "attributes": [],
+  "price": [
+   23,
+   23
+  ],
+  "images": [
+   "/products/2023-11-pack-rinopas-ecomerceportada2.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6338,
+  "slug": "probactis-strep-kids",
+  "name": "Probactis Strep Kids®",
+  "group": "otros",
+  "ficha": null,
+  "description": [
+   "Complemento probiótico infantil con Streptococcus salivarius K12 y vitamina D3, en envase de 30 sobres. Puede contener trazas de proteína de leche. Consulta con tu profesional sanitario."
+  ],
+  "attributes": [],
+  "price": [
+   23,
+   23
+  ],
+  "images": [
+   "/products/2023-11-home-consumidor-pack-strepkids.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6337,
+  "slug": "probactis-strep",
+  "name": "Probactis Strep®",
+  "group": "otros",
+  "ficha": null,
+  "description": [
+   "Complemento probiótico con Streptococcus salivarius K12 y vitamina D, en envase de 30 pastillas para chupar. Puede contener trazas de proteína de leche. Consulta con tu profesional sanitario."
+  ],
+  "attributes": [],
+  "price": [
+   23,
+   23
+  ],
+  "images": [
+   "/products/2023-11-pack-strep-2.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5106,
+  "slug": "pulsioximetro-cms-50n",
+  "name": "Pulsioxímetro CMS 50N",
+  "group": "oxigenoterapia",
+  "ficha": null,
+  "description": [],
+  "attributes": [],
+  "price": [
+   45,
+   45
+  ],
+  "images": [
+   "/products/2020-07-nuevo-10.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5134,
+  "slug": "pulsioximetro-inteligente-bcoxygen-oxysleep",
+  "name": "Pulsioxímetro Inteligente BCOXYGEN OXYSLEEP",
+  "group": "oxigenoterapia",
+  "ficha": null,
+  "description": [
+   "Pulsioxímetro de muñeca inteligente BCOXYGEN OXYSLEEP.",
+   "Nuevo producto para análisis y medición de la saturación de oxígeno, frecuencia cardiaca y monitor de sueño.",
+   "Incorpora conexión inalámbrica a través de la APP ViHealt, disponible para Android e IOS.",
+   "Es un moderno y eficaz pulsioxímetro que permite conocer los diferentes datos medidos en tiempo real tanto en el analizador como en el smartphone, así como memorizar los datos de forma continuada para posteriormente poder exportarlos al smartphone de una forma sencilla y rápida.",
+   "La sincronización de datos se realiza en tiempo real, de forma inmediata y se muestra en el smartphone a través de la APP ViHealt.",
+   "Una característica destacable y diferenciadora del pulsioxímetro BCOXYGEN OXYSLEEP es que tiene la posibilidad de una vibración inteligente , cuando la saturación de oxígeno cae por debajo del valor predefinido el pulsioxímetro empieza a vibrar y no se interrumpe hasta que se recupera la saturación de oxígeno o se pulsa el botón para interrumpirla.",
+   "Incluye un sensor que en lugar de ajustarse en la parte distan del dedo tiene forma de anillo, con lo que se introduce en el dedo colocándose alrededor de una falange. Lo que hace que sea más cómodo que otros modelos, ya que se ajusta perfectamente, es cómodo de usar y no se cae con facilidad por lo que aporta una medición más precisa y completa."
+  ],
+  "attributes": [],
+  "price": [
+   185,
+   185
+  ],
+  "images": [
+   "/products/2020-10-nuevo-12.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5002,
+  "slug": "pulsioximetro-pediatrico-de-dedo",
+  "name": "Pulsioxímetro Pediátrico de Dedo",
+  "group": "oxigenoterapia",
+  "ficha": null,
+  "description": [
+   "Pulsioxímetro pediátrico con dibujo de oso panda que mide la saturación de oxígeno y la frecuencia de pulso.",
+   "Pantalla OLED de dos colores; color, azul y amarillo. Apagado automático del pulsioxímetro después de 8 segundos de inactividad."
+  ],
+  "attributes": [],
+  "price": [
+   45,
+   45
+  ],
+  "images": [
+   "/products/2020-02-nuevo-11.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 6765,
+  "slug": "quinton-dermo-accion",
+  "name": "Quinton Dermo Acción",
+  "group": "otros",
+  "ficha": null,
+  "description": [
+   "QUINTON DERMO ACCION es una solución fisiológica, hipertónica al 21% de Agua de Mar para la piel en spray."
+  ],
+  "attributes": [],
+  "price": [
+   13,
+   13
+  ],
+  "images": [
+   "/products/2024-11-quintondermo.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1304,
+  "slug": "quinton-nasal-higiene-diaria-isotonico",
+  "name": "Quinton Nasal Higiene Diaria Isotónico",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Spray nasal de 150 ml de agua de mar en solución isotónica, para la higiene nasal."
+  ],
+  "attributes": [],
+  "price": [
+   13.5,
+   13.5
+  ],
+  "images": [
+   "/products/2019-09-quinton-higiene-diaria.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1303,
+  "slug": "quinton-nasal-pediatrico-0-6-anos",
+  "name": "Quinton Nasal Pediatrico (0-6 años)",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Spray nasal de 100 ml para la higiene diaria de la nariz en niños de 0 a 6 años."
+  ],
+  "attributes": [],
+  "price": [
+   13,
+   13
+  ],
+  "images": [
+   "/products/2019-08-quinton-nasal-pediatric-0-6-anos.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1305,
+  "slug": "quinton-nasal-plus-hipertonico",
+  "name": "Quinton Nasal Plus Hipertónico",
+  "group": "nasal",
+  "ficha": null,
+  "description": [
+   "Spray nasal de agua de mar en solución hipertónica, para el lavado de las fosas nasales."
+  ],
+  "attributes": [],
+  "price": [
+   13.5,
+   13.5
+  ],
+  "images": [
+   "/products/2019-08-quinton-action-plus-nasal-hygiene.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5601,
+  "slug": "sensor-para-pulsioximetro-inteligente-bcoxygen-oxysleep",
+  "name": "Sensor para Pulsioxímetro Inteligente BCOXYGEN OXYSLEEP",
+  "group": "oxigenoterapia",
+  "ficha": null,
+  "description": [
+   "Sensor para Pulsioxímetro inteligente BCOXYGEN OXYSLEEP que en lugar de ajustarse en la parte distal del dedo tiene forma de anillo, con lo que se introduce en el dedo colocándose alrededor de una falange. Lo que hace que sea más cómodo que otros modelos, ya que se ajusta perfectamente, es cómodo de usar y no se cae con facilidad por lo que aporta una medición más precisa y completa."
+  ],
+  "attributes": [],
+  "price": [
+   42,
+   42
+  ],
+  "images": [
+   "/products/2022-05-nuevo-9.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1292,
+  "slug": "shaker-classic",
+  "name": "Shaker Classic",
+  "group": "secreciones",
+  "ficha": "opep",
+  "description": [
+   "El Shaker Classic es por tanto un dispositivo respiratorio efectivo y muy fácil de usar, que favorece la movilización y aumento del moco respiratorio.",
+   "El \"Shaker\" es una unidad de oscilación de alta frecuencia, lo que trae consigo que al espirar por vía oral a través del Shaker, es capaz de generar efectos vibratorios asociados con una presión espiratoria positiva (PEP). Ello genera la movilización y liberación de las secreciones pulmonares (mucosidad) favoreciendo su eliminación."
+  ],
+  "attributes": [],
+  "price": [
+   45,
+   45
+  ],
+  "images": [
+   "/products/2019-09-shaker-classic.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5595,
+  "slug": "shaker-deluxe-kids",
+  "name": "Shaker Deluxe Kids",
+  "group": "secreciones",
+  "ficha": "opep",
+  "description": [
+   "El Shaker Deluxe Kids® es un modelo de reciente aparición, dirigido al público infantil, incorpora una serie de pegatinas con las que podrá crear su propio diseño. Que además de ayudar a eliminar las secreciones, harán de la experiencia de utilizar el Shaker Kids una posibilidad de juego.",
+   "Incorpora dos boquillas, una de silicona y otra ovalada de plástico duro.",
+   "Ofrece una resistencia de 8cmH2O"
+  ],
+  "attributes": [],
+  "price": [
+   56,
+   56
+  ],
+  "images": [
+   "/products/2022-05-shaker-de-luxe-kids.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5598,
+  "slug": "shaker-deluxe-light",
+  "name": "Shaker Deluxe Light",
+  "group": "secreciones",
+  "ficha": "opep",
+  "description": [
+   "El Shaker Deluxe Light® está dirigido a público adulto.",
+   "Diseño ergonómico, con dos boquillas intercambiables, de silicona y plástico.",
+   "Ofrece una resistencia de 8cmH2O"
+  ],
+  "attributes": [],
+  "price": [
+   56,
+   56
+  ],
+  "images": [
+   "/products/2022-05-shaker-de-luxe-light.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1291,
+  "slug": "shaker-medic-plus",
+  "name": "Shaker Medic Plus",
+  "group": "secreciones",
+  "ficha": "opep",
+  "description": [
+   "Shaker Medic Plus es un sencillo aparato que favorece la expectoración de mucosidades del tracto respiratorio.",
+   "Diseñado en material autoclavable permite, al esterilizarlo, ser utilizado por más de un usuario.",
+   "Provoca vibración en las vías respiratorias altas facilitando la eliminación de flemas.",
+   "Especialmente indicado en casos que produzcan mucha mucosidad.",
+   "Asma, EPOC, bronquitis, enfisema,...",
+   "l Shaker Medic Plus es un aparato que favorece la movilización y expectoración del moco de las vías respiratorias.",
+   "Al exhalar a través de la boquilla, la bola de acero que contiene en su interior produce una vibración que ayuda a movilizar y eliminar las flemas acumuladas en el tracto respiratorio.",
+   "Este modelo de reciente aparición en el mercado además de su novedoso diseño, tiene la particularidad de ser autoclavable. Lo que lo hace especialmente interesante para su uso en entorno hospitalario y de servicios de fisioterapia respiratoria pues puede ser utilizado por varios usuarios.",
+   "Shaker Medic Plus incorpora dos boquillas: una de silicona (no autoclavable) y otra blanca de material autoclavable."
+  ],
+  "attributes": [],
+  "price": [
+   55,
+   55
+  ],
+  "images": [
+   "/products/2019-08-shaker-medic-plus.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1310,
+  "slug": "vortex-con-mascara-de-adulto",
+  "name": "Vortex con Máscara de Adulto",
+  "group": "camaras",
+  "ficha": null,
+  "description": [
+   "La Vortex Cámara Expansora con máscara para adultos es un dispositivo diseñado para ampliar la capacidad respiratoria tanto en adultos como en niños de 4 años en adelante. Esta cámara de expansión está equipada con una máscara diseñada específicamente para adaptarse a las características anatómicas de un adulto."
+  ],
+  "attributes": [],
+  "price": [
+   34.71,
+   34.71
+  ],
+  "images": [
+   "/products/2019-09-nuevo-13.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 1308,
+  "slug": "vortex-con-mascarilla-de-bebe-mariquita-0-2-anos",
+  "name": "Vortex con mascarilla de bebé \"Mariquita\" (0-2 años)",
+  "group": "camaras",
+  "ficha": null,
+  "description": [
+   "Cámara de inhalación Vortex con mascarilla de bebé «Mariquita», para usar con inhaladores presurizados. Permite sostener la cámara y activar el inhalador con una sola mano."
+  ],
+  "attributes": [],
+  "price": [
+   32.35,
+   32.35
+  ],
+  "images": [
+   "/products/2021-10-nuevo-14.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5493,
+  "slug": "vortex-con-mascarilla-de-bebe-rana-2-anos",
+  "name": "Vortex con mascarilla de bebé \"Rana\" (+ 2 años)",
+  "group": "camaras",
+  "ficha": null,
+  "description": [
+   "Vortex con mascarilla \"Rana\" son cámaras espaciadoras para tratamiento con inhaladores, incluye la ayuda para la operación con una sola mano. Esto hace que las sesiones de tratamiento con pacientes muy jóvenes sean mucho más fáciles, ya que sólo se necesita una mano para sostener la cámara y activar simultáneamente el MDI."
+  ],
+  "attributes": [],
+  "price": [
+   32.35,
+   32.35
+  ],
+  "images": [
+   "/products/2021-10-nuevo-15.webp"
+  ],
+  "status": 1
+ },
+ {
+  "id": 5498,
+  "slug": "vortex-con-pieza-bucal-4-anos",
+  "name": "Vortex con pieza bucal +4 años",
+  "group": "camaras",
+  "ficha": null,
+  "description": [
+   "VORTEX® son cámaras espaciadoras para tratamiento con inhaladores, es un accesorio de inhalación que se utiliza en combinación con fármacos en aerosol o con inhaladores presurizados para el tratamiento de afecciones de las vías respiratorias."
+  ],
+  "attributes": [],
+  "price": [
+   24.71,
+   24.71
+  ],
+  "images": [
+   "/products/2021-10-vortex-boquilla-2.webp"
+  ],
+  "status": -1
+ }
+]

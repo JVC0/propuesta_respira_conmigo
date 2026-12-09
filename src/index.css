@@ -1,0 +1,141 @@
+@import 'tailwindcss' source('./');
+@source not './data';
+
+@theme {
+  --color-purple: #724587;
+  --color-purple-deep: #56306a;
+  --color-blue: #008ec6;
+  --color-blue-deep: #00678f;
+  --color-ink: #2d2636;
+  --color-muted: #5d5667;
+  --color-line: #e4dfea;
+  --color-plum: #331c45;
+
+  --font-display: 'Marcellus', Georgia, serif;
+  --font-sans: 'Figtree', Verdana, sans-serif;
+
+  --breakpoint-*: initial;
+  --breakpoint-sm: 561px;
+  --breakpoint-md: 761px;
+  --breakpoint-lg: 961px;
+}
+
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-mist: var(--mist);
+}
+
+@utility wrap {
+  width: min(1220px, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+@utility section-y {
+  padding-block: clamp(3.25rem, 7.5vw, 6.5rem);
+}
+
+@utility wing {
+  border-radius: clamp(28px, 4.5vw, 56px) 6px;
+}
+
+@layer base {
+  :root,
+  [data-area='clinica'] {
+    --accent: var(--color-purple);
+    --accent-deep: var(--color-purple-deep);
+    --mist: #f6f2f9;
+    --wave: #a883bd;
+    --footer: var(--color-plum);
+  }
+  [data-area='medicaer'] {
+    --accent: var(--color-blue-deep);
+    --accent-deep: #004f6e;
+    --mist: #eef7fc;
+    --wave: #2ba6d6;
+    --footer: #00293b;
+  }
+
+  @media (max-width: 960px) {
+    html { scroll-padding-bottom: 5rem; }
+  }
+
+  :root {
+    color-scheme: light;
+    font-family: var(--font-sans);
+    font-size: 106.25%;
+    line-height: 1.6;
+    color: var(--color-ink);
+    background: #fff;
+  }
+
+  img, iframe { display: inline; vertical-align: baseline; }
+  a { color: var(--accent); text-decoration-line: underline; text-underline-offset: 0.2em; }
+  a:hover { color: var(--accent-deep); }
+  :focus-visible { outline: 3px solid var(--color-blue); outline-offset: 2px; }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.18;
+    color: var(--accent-deep);
+    margin: 0 0 0.6em;
+    text-wrap: balance;
+  }
+  h1 { font-size: clamp(min(2.15rem, 9.5vw), 5vw, 3.9rem); line-height: 1.08; }
+  h2 { font-size: clamp(1.75rem, 3.6vw, 2.85rem); line-height: 1.12; }
+  h3 { font-size: 1.35rem; }
+  p { margin: 0 0 1em; max-width: 68ch; }
+  ul, ol { margin: 0 0 1em; }
+  address { font-style: normal; margin-bottom: 0.6em; }
+
+  input, select {
+    width: 100%;
+    min-height: 46px;
+    padding: 0.5rem 0.8rem;
+    font: 400 1rem var(--font-sans);
+    color: var(--color-ink);
+    background: #fff;
+    border: 1px solid #857d91;
+    border-radius: 10px;
+  }
+  input::placeholder { color: #757575; }
+}
+
+@layer components {
+  .button {
+    @apply inline-flex min-h-[48px] cursor-pointer items-center justify-center rounded-[999px] border-2 border-accent bg-accent px-6 py-[0.6rem] text-center text-[0.98rem] leading-[1.2] font-bold text-white no-underline;
+  }
+  .button:hover {
+    @apply border-accent-deep bg-accent-deep text-white;
+  }
+  .button--ghost {
+    @apply bg-transparent text-accent;
+  }
+  .actions {
+    @apply mt-7 flex flex-wrap gap-3;
+  }
+
+  .on-dark { color: #fff; }
+  .on-dark :is(h1, h2, h3) { color: #fff; }
+  .on-dark a:not(.button), .on-dark a:not(.button):hover { color: #fff; }
+  .on-dark .button { border-color: #fff; background: #fff; color: var(--accent-deep); }
+  .on-dark .button:hover { border-color: var(--mist); background: var(--mist); }
+  .on-dark .button--ghost { border-color: rgb(255 255 255 / 0.7); background: transparent; color: #fff; }
+  .on-dark .button--ghost:hover { border-color: #fff; background: rgb(255 255 255 / 0.14); color: #fff; }
+  .on-dark :focus-visible { outline-color: #fff; }
+
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .breath-draw {
+        animation: breath-draw linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 45%;
+      }
+    }
+  }
+  @keyframes breath-draw {
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0 0 0 0); }
+  }
+}
