@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { SITE, whatsappLink } from '../config'
 import type { Area } from '../content/pages'
-import { contactPath, normalizePath } from './links'
+import { asset, contactPath, normalizePath } from './links'
 import { AREAS, COMMON } from './menu'
 import { useHydrated } from './useHydrated'
 import './Header.css'
@@ -65,10 +65,10 @@ export function Header({ area: routeArea }: { area: Area }) {
         <div className="nav-wrap nav-bar">
           <Link className="nav-logos" to="/" aria-label={`${LOGO_NAMES[area]}, inicio`}>
             {area !== 'medicaer' && (
-              <img className="nav-logo-rc" src="/img/logo-respira-conmigo.png" alt="Clínica Respira Conmigo" width="640" height="315" />
+              <img className="nav-logo-rc" src={asset('/img/logo-respira-conmigo.png')} alt="Clínica Respira Conmigo" width="640" height="315" />
             )}
             {area !== 'clinica' && (
-              <img className="nav-logo-ma" src="/img/logo-medicaer.png" alt="MedicAer" width="640" height="187" />
+              <img className="nav-logo-ma" src={asset('/img/logo-medicaer.png')} alt="MedicAer" width="640" height="187" />
             )}
           </Link>
 

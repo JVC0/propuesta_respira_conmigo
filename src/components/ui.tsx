@@ -1,7 +1,7 @@
 import { useId } from 'react'
 import { Link } from 'react-router'
 import type { Cta } from '../content/pages'
-import { contactPath } from './links'
+import { asset, contactPath } from './links'
 
 export function Ctas({ items, className = '' }: { items: Cta[]; className?: string }) {
   return (
@@ -55,5 +55,5 @@ export function Photo({ src, alt, eager = false, className = 'aspect-4/3' }: {
   eager?: boolean
   className?: string
 }) {
-  return <img className={`wing block w-full object-cover ${className}`} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} />
+  return <img className={`wing block w-full object-cover ${className}`} src={asset(src)} alt={alt} loading={eager ? 'eager' : 'lazy'} />
 }

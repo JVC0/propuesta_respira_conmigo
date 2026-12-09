@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { ProductGrid, ProductStage, Rows, Tiles } from '../components/blocks'
-import { contactPath } from '../components/links'
+import { asset, contactPath } from '../components/links'
 import { Steps } from '../components/Steps'
 import { split } from '../components/styles'
 import { BreathLine, Ctas, Photo } from '../components/ui'
@@ -76,7 +76,7 @@ export function Home() {
           <div className="grid grid-cols-2 gap-5 max-md:grid-cols-[minmax(0,1fr)] max-md:gap-3 max-md:[@media(max-height:680px)]:gap-2">
             <Door
               area="clinica"
-              media={<img className="size-full object-cover object-[50%_35%]" src="/img/consulta-pediatrica.webp" alt="Consulta de la clínica con libélulas y la palabra Respira en la pared" />}
+              media={<img className="size-full object-cover object-[50%_35%]" src={asset('/img/consulta-pediatrica.webp')} alt="Consulta de la clínica con libélulas y la palabra Respira en la pared" />}
               name="Clínica Respira Conmigo"
               text="Fisioterapia respiratoria en Tenerife para bebés, niños y adultos. Más de 20 años de experiencia profesional."
               action={{ to: contactPath('clinica'), label: 'Pedir cita' }}
@@ -129,7 +129,7 @@ export function Home() {
 
       <section className="on-dark bg-accent-deep" data-area="clinica">
         <div className="grid grid-cols-[1fr_1fr] max-md:grid-cols-[minmax(0,1fr)]">
-          <img className="size-full min-h-[300px] object-cover" src="/img/gimnasio-readaptacion.webp" alt="Gimnasio de readaptación de la clínica" loading="lazy" />
+          <img className="size-full min-h-[300px] object-cover" src={asset('/img/gimnasio-readaptacion.webp')} alt="Gimnasio de readaptación de la clínica" loading="lazy" />
           <div className="section-y px-[clamp(1.25rem,5vw,5rem)]">
             <h2>Ejercicio adaptado y monitorizado</h2>
             <p>Programas individualizados, progresivos y monitorizados. Cuando proceda, controlamos:</p>
@@ -173,7 +173,7 @@ export function Home() {
           <ul role="list" className="m-0 grid grid-cols-3 auto-rows-[clamp(190px,21vw,270px)] gap-3 max-md:grid-cols-2 max-md:auto-rows-[170px]">
             {ROOMS.map((room) => (
               <li key={room.photo} className={`relative overflow-hidden rounded-[28px_6px] ${room.cell}`}>
-                <img className="size-full object-cover" src={`/img/${room.photo}.webp`} alt={room.alt} loading="lazy" />
+                <img className="size-full object-cover" src={asset(`/img/${room.photo}.webp`)} alt={room.alt} loading="lazy" />
                 <span className="absolute bottom-3 left-3 mr-3 rounded-[16px] bg-white px-3 py-1 text-[0.9rem] leading-[1.35] font-bold text-accent-deep">{room.label}</span>
               </li>
             ))}
@@ -190,7 +190,7 @@ export function Home() {
 
       <section className="section-y bg-mist" data-area="medicaer">
         <div className="wrap">
-          <img className="mb-5 w-[200px] mix-blend-multiply" src="/img/logo-medicaer.png" alt="MedicAer" width="640" height="187" loading="lazy" />
+          <img className="mb-5 w-[200px] mix-blend-multiply" src={asset('/img/logo-medicaer.png')} alt="MedicAer" width="640" height="187" loading="lazy" />
           <h2>Sueño, CPAP y soluciones respiratorias</h2>
           <div className="mt-8">
             <Tiles items={MEDICAER_LINKS} />

@@ -1,4 +1,5 @@
 import data from '../data/products.json'
+import { asset } from '../components/links'
 
 export type Product = {
   id: number
@@ -13,7 +14,7 @@ export type Product = {
   status: number
 }
 
-export const PRODUCTS = data as Product[]
+export const PRODUCTS = (data as Product[]).map((p) => ({ ...p, images: p.images.map(asset) }))
 
 export const GROUPS: Record<string, string> = {
   equipos: 'Equipos CPAP y AutoCPAP',
