@@ -27,7 +27,7 @@ function App() {
 
   return (
     <div data-area={route.area}>
-      <a className="absolute left-[-999px] focus:left-4 focus:top-4 focus:z-40 focus:bg-white focus:px-4 focus:py-2" href="#contenido">Saltar al contenido</a>
+      <a className="absolute left-[-999px] focus:left-4 focus:top-4 focus:z-40 focus:bg-surface focus:px-4 focus:py-2" href="#contenido">Saltar al contenido</a>
       <Header area={route.area} />
       <main id="contenido">{route.element}</main>
       <Footer area={route.area} />

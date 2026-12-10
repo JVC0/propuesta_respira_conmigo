@@ -49,7 +49,7 @@ function Door({ area, media, name, text, action, more }: {
   more: { to: string; label: string }
 }) {
   return (
-    <div className="wing flex min-w-0 flex-col overflow-hidden bg-accent-deep max-md:rounded-[24px_4px]" data-area={area}>
+    <div className="wing flex min-w-0 flex-col overflow-hidden bg-(--brand-deep) max-md:rounded-[24px_4px]" data-area={area}>
       <div className="h-[clamp(80px,calc(100vh-540px),300px)] max-md:hidden">{media}</div>
       <div className="on-dark flex flex-1 flex-col p-[clamp(1.1rem,min(2.6vw,3vh),2.25rem)] max-md:p-3">
         <h2 className="mb-2 text-[clamp(1.4rem,2.6vw,2.2rem)] max-md:[@media(max-height:680px)]:mb-1 max-md:[@media(max-height:680px)]:text-[1.2rem]">{name}</h2>
@@ -99,7 +99,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="section-y bg-[#f4eff8]">
+      <section className="section-y bg-tint">
         <div className="wrap">
           <h2>Respirar es mucho más que mover aire</h2>
           <p className="text-[1.14rem]">
@@ -110,7 +110,7 @@ export function Home() {
             <div className="breath-draw max-md:hidden">
               <BreathLine className="h-[clamp(90px,13vw,170px)]" />
             </div>
-            <ul role="list" className="m-0 grid grid-cols-4 font-display text-[clamp(1.5rem,3.2vw,2.7rem)] text-purple-deep max-md:grid-cols-[minmax(0,1fr)] max-md:border-l-[3px] max-md:border-purple max-md:pl-5 max-md:text-[1.9rem]">
+            <ul role="list" className="m-0 grid grid-cols-4 font-display text-[clamp(1.5rem,3.2vw,2.7rem)] text-accent-deep max-md:grid-cols-[minmax(0,1fr)] max-md:border-l-[3px] max-md:border-accent max-md:pl-5 max-md:text-[1.9rem]">
               {METHOD.map((verb) => <li key={verb} className="pt-3 max-md:py-1">{verb}</li>)}
             </ul>
           </div>
@@ -127,7 +127,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="on-dark bg-accent-deep" data-area="clinica">
+      <section className="on-dark bg-(--brand-deep)" data-area="clinica">
         <div className="grid grid-cols-[1fr_1fr] max-md:grid-cols-[minmax(0,1fr)]">
           <img className="size-full min-h-[300px] object-cover" src={asset('/img/gimnasio-readaptacion.webp')} alt="Gimnasio de readaptación de la clínica" loading="lazy" />
           <div className="section-y px-[clamp(1.25rem,5vw,5rem)]">
@@ -174,11 +174,11 @@ export function Home() {
             {ROOMS.map((room) => (
               <li key={room.photo} className={`relative overflow-hidden rounded-[28px_6px] ${room.cell}`}>
                 <img className="size-full object-cover" src={asset(`/img/${room.photo}.webp`)} alt={room.alt} loading="lazy" />
-                <span className="absolute bottom-3 left-3 mr-3 rounded-[16px] bg-white px-3 py-1 text-[0.9rem] leading-[1.35] font-bold text-accent-deep">{room.label}</span>
+                <span className="absolute bottom-3 left-3 mr-3 rounded-[16px] bg-surface px-3 py-1 text-[0.9rem] leading-[1.35] font-bold text-accent-deep">{room.label}</span>
               </li>
             ))}
           </ul>
-          <div className="wing mt-3 grid grid-cols-[1fr_1.1fr] items-center gap-x-12 gap-y-4 bg-white p-[clamp(1.5rem,4vw,3rem)] max-md:grid-cols-[minmax(0,1fr)]">
+          <div className="wing mt-3 grid grid-cols-[1fr_1.1fr] items-center gap-x-12 gap-y-4 bg-surface p-[clamp(1.5rem,4vw,3rem)] max-md:grid-cols-[minmax(0,1fr)]">
             <h2 className="m-0 text-[clamp(1.5rem,2.6vw,2.1rem)]">Fotobiomodulación, una herramienta complementaria</h2>
             <div>
               <p className="text-[1.08rem]">Un recurso terapéutico que se selecciona tras la valoración, en casos concretos.</p>
@@ -190,7 +190,7 @@ export function Home() {
 
       <section className="section-y bg-mist" data-area="medicaer">
         <div className="wrap">
-          <img className="mb-5 w-[200px] mix-blend-multiply" src={asset('/img/logo-medicaer.png')} alt="MedicAer" width="640" height="187" loading="lazy" />
+          <img className="logo-plate mb-5 w-[200px] mix-blend-multiply" src={asset('/img/logo-medicaer.png')} alt="MedicAer" width="640" height="187" loading="lazy" />
           <h2>Sueño, CPAP y soluciones respiratorias</h2>
           <div className="mt-8">
             <Tiles items={MEDICAER_LINKS} />
@@ -217,7 +217,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="section-y bg-[#f4eff8]" data-area="clinica">
+      <section className="section-y bg-tint" data-area="clinica">
         <div className="wrap">
           <h2>Cómo empezamos</h2>
           <div className="mt-10"><Steps /></div>

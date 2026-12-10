@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import { PageHead } from '../components/PageHead'
 import { ArticleSection, ProductStage, Rows, Tiles } from '../components/blocks'
 import { groupPath } from '../components/links'
-import { Closing, Ctas, Photo } from '../components/ui'
+import { Ctas, Photo } from '../components/ui'
 import { CLINIC_AREAS, PAGES, type ContentPage } from '../content/pages'
 import { GROUPS, PRODUCTS } from '../content/catalog'
 import { Steps } from '../components/Steps'
@@ -84,8 +84,8 @@ export function Medicaer() {
               const image = PRODUCTS.find((p) => p.slug === COVERS[id])?.images[0]
               return (
                 <li key={id}>
-                  <Link to={groupPath(id)} className="flex h-full items-center gap-4 rounded-[24px_4px] border border-line bg-white p-3 pr-5 leading-[1.3] font-bold text-ink no-underline hover:border-accent hover:text-accent-deep">
-                    {image && <img className="size-[76px] flex-none object-contain" src={image} alt="" width="76" height="76" loading="lazy" />}
+                  <Link to={groupPath(id)} className="flex h-full items-center gap-4 rounded-[24px_4px] border border-line bg-surface p-3 pr-5 leading-[1.3] font-bold text-ink no-underline hover:border-accent hover:text-accent-deep">
+                    {image && <img className="size-[76px] flex-none rounded-[10px] bg-white object-contain" src={image} alt="" width="76" height="76" loading="lazy" />}
                     {label}
                   </Link>
                 </li>
@@ -94,8 +94,6 @@ export function Medicaer() {
           </ul>
         </div>
       </section>
-
-      <Closing items={[{ label: 'Solicitar asesoramiento', contact: 'medicaer' }]} />
     </>
   )
 }
@@ -150,8 +148,6 @@ export function Instalaciones() {
           <p><Link className={tapLink} to="/contacto">Ver dirección y horario</Link></p>
         </ArticleSection>
       </div>
-
-      <Closing items={[{ label: 'Pedir cita', contact: 'clinica' }]} />
     </>
   )
 }

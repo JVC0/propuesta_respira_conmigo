@@ -6,9 +6,6 @@
   --color-purple-deep: #56306a;
   --color-blue: #008ec6;
   --color-blue-deep: #00678f;
-  --color-ink: #2d2636;
-  --color-muted: #5d5667;
-  --color-line: #e4dfea;
   --color-plum: #331c45;
 
   --font-display: 'Marcellus', Georgia, serif;
@@ -21,6 +18,11 @@
 }
 
 @theme inline {
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --color-tint: var(--tint);
   --color-accent: var(--accent);
   --color-accent-deep: var(--accent-deep);
   --color-mist: var(--mist);
@@ -47,6 +49,7 @@
     --mist: #f6f2f9;
     --wave: #a883bd;
     --footer: var(--color-plum);
+    --brand-deep: var(--color-purple-deep);
   }
   [data-area='medicaer'] {
     --accent: var(--color-blue-deep);
@@ -54,6 +57,33 @@
     --mist: #eef7fc;
     --wave: #2ba6d6;
     --footer: #00293b;
+    --brand-deep: #004f6e;
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --ink: #ece8f1;
+    --muted: #b8b0c4;
+    --line: #3b3347;
+    --surface: #221b2b;
+    --page: #161219;
+    --tint: #1d1724;
+    --on-accent: #1b1222;
+  }
+  :root[data-theme='dark'],
+  :root[data-theme='dark'] [data-area='clinica'] {
+    --accent: #c9a6dc;
+    --accent-deep: #e6d3f1;
+    --mist: #1f1927;
+    --wave: #a883bd;
+    --footer: #0e0a12;
+  }
+  :root[data-theme='dark'] [data-area='medicaer'] {
+    --accent: #6cc4ea;
+    --accent-deep: #b5e2f5;
+    --mist: #14222b;
+    --wave: #2ba6d6;
+    --footer: #071720;
   }
 
   @media (max-width: 960px) {
@@ -65,8 +95,15 @@
     font-family: var(--font-sans);
     font-size: 106.25%;
     line-height: 1.6;
-    color: var(--color-ink);
-    background: #fff;
+    color: var(--ink);
+    background: var(--page);
+    --ink: #2d2636;
+    --muted: #5d5667;
+    --line: #e4dfea;
+    --surface: #fff;
+    --page: #fff;
+    --tint: #f4eff8;
+    --on-accent: #fff;
   }
 
   img, iframe { display: inline; vertical-align: baseline; }
@@ -94,20 +131,20 @@
     min-height: 46px;
     padding: 0.5rem 0.8rem;
     font: 400 1rem var(--font-sans);
-    color: var(--color-ink);
-    background: #fff;
+    color: var(--ink);
+    background: var(--surface);
     border: 1px solid #857d91;
     border-radius: 10px;
   }
-  input::placeholder { color: #757575; }
+  input::placeholder { color: var(--muted); }
 }
 
 @layer components {
   .button {
-    @apply inline-flex min-h-[48px] cursor-pointer items-center justify-center rounded-[999px] border-2 border-accent bg-accent px-6 py-[0.6rem] text-center text-[0.98rem] leading-[1.2] font-bold text-white no-underline;
+    @apply inline-flex min-h-[48px] cursor-pointer items-center justify-center rounded-[999px] border-2 border-accent bg-accent px-6 py-[0.6rem] text-center text-[0.98rem] leading-[1.2] font-bold text-(--on-accent) no-underline;
   }
   .button:hover {
-    @apply border-accent-deep bg-accent-deep text-white;
+    @apply border-accent-deep bg-accent-deep text-(--on-accent);
   }
   .button--ghost {
     @apply bg-transparent text-accent;
@@ -119,8 +156,8 @@
   .on-dark { color: #fff; }
   .on-dark :is(h1, h2, h3) { color: #fff; }
   .on-dark a:not(.button), .on-dark a:not(.button):hover { color: #fff; }
-  .on-dark .button { border-color: #fff; background: #fff; color: var(--accent-deep); }
-  .on-dark .button:hover { border-color: var(--mist); background: var(--mist); }
+  .on-dark .button { border-color: #fff; background: #fff; color: var(--brand-deep); }
+  .on-dark .button:hover { border-color: #f1ebf5; background: #f1ebf5; color: var(--brand-deep); }
   .on-dark .button--ghost { border-color: rgb(255 255 255 / 0.7); background: transparent; color: #fff; }
   .on-dark .button--ghost:hover { border-color: #fff; background: rgb(255 255 255 / 0.14); color: #fff; }
   .on-dark :focus-visible { outline-color: #fff; }

@@ -1,6 +1,6 @@
 import { PageHead } from '../components/PageHead'
 import { ArticleSection, BulletList } from '../components/blocks'
-import { Closing, Ctas } from '../components/ui'
+import { Ctas } from '../components/ui'
 
 const AREAS = ['Fisioterapia respiratoria pediátrica', 'Enfermedades respiratorias crónicas', 'Bronquiectasias y manejo de secreciones', 'Valoración y entrenamiento de musculatura respiratoria', 'Vía aérea superior', 'Prehabilitación y recuperación tras cirugía', 'Ejercicio respiratorio y readaptación física', 'Pacientes con necesidades respiratorias complejas']
 
@@ -30,7 +30,7 @@ export function Isabel() {
         <ArticleSection title="Formación">
           <ol role="list" className="mb-5">
             {FORMATION.map((f) => (
-              <li key={f.year} className="relative grid grid-cols-[4.5rem_minmax(0,1fr)] items-center gap-x-3 py-3 pl-8 before:absolute before:top-1/2 before:left-0 before:z-1 before:size-3 before:-translate-y-1/2 before:rounded-full before:border-2 before:border-accent before:bg-white before:content-[''] after:absolute after:inset-y-0 after:left-[calc(0.375rem-1px)] after:w-0.5 after:bg-accent/30 after:content-[''] first:after:top-1/2 last:after:bottom-1/2">
+              <li key={f.year} className="relative grid grid-cols-[4.5rem_minmax(0,1fr)] items-center gap-x-3 py-3 pl-8 before:absolute before:top-1/2 before:left-0 before:z-1 before:size-3 before:-translate-y-1/2 before:rounded-full before:border-2 before:border-accent before:bg-surface before:content-[''] after:absolute after:inset-y-0 after:left-[calc(0.375rem-1px)] after:w-0.5 after:bg-accent/30 after:content-[''] first:after:top-1/2 last:after:bottom-1/2">
                 <span className="text-[1.2rem] font-bold tabular-nums text-accent-deep">{f.year}</span>
                 <span>{f.text}</span>
               </li>
@@ -42,8 +42,6 @@ export function Isabel() {
         <ArticleSection title="Beca SEPAR Solidaria" text="En 2014 fue beneficiaria de una Beca SEPAR Solidaria y participó en Nicaragua como docente de médicos, enfermeros y fisioterapeutas." />
         <ArticleSection title="Forma de trabajar" text="No todas las personas necesitan las mismas técnicas ni el mismo número de sesiones. El primer paso es valorar, establecer objetivos y decidir qué puede aportar la fisioterapia respiratoria. En algunos casos será tratamiento específico; en otros, ejercicio, entrenamiento, educación, seguimiento o derivación. La tecnología puede ayudar, pero no sustituye el razonamiento clínico." />
       </div>
-
-      <Closing items={[{ label: 'Pedir cita', contact: 'clinica' }]} />
     </>
   )
 }

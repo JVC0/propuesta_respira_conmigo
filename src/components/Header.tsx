@@ -5,6 +5,7 @@ import type { Area } from '../content/pages'
 import { asset, contactPath, normalizePath } from './links'
 import { AREAS, COMMON } from './menu'
 import { useHydrated } from './useHydrated'
+import { useTheme } from './useTheme'
 import './Header.css'
 
 const LOGO_NAMES = { clinica: 'Clínica Respira Conmigo', medicaer: 'MedicAer', comun: 'Clínica Respira Conmigo y MedicAer' }
@@ -18,10 +19,12 @@ export function Header({ area: routeArea }: { area: Area }) {
   const asked = hydrated && path === '/contacto' ? new URLSearchParams(search).get('area') : null
   const area: Area = asked === 'medicaer' || asked === 'clinica' ? asked : routeArea
   const current = area === 'comun' ? null : AREAS[area]
+  const { theme, toggle: toggleTheme } = useTheme()
 
   useEffect(() => {
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', area === 'medicaer' ? '#d3eaf6' : '#e4d6ef')
-  }, [area])
+    const color = theme === 'dark' ? (area === 'medicaer' ? '#16313f' : '#2a2035') : area === 'medicaer' ? '#d3eaf6' : '#e4d6ef'
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', color)
+  }, [area, theme])
 
   const [trail, setTrail] = useState<{ area: Area; leaving: Area | null }>({ area, leaving: null })
   if (trail.area !== area) setTrail({ area, leaving: trail.area })
@@ -114,7 +117,14 @@ export function Header({ area: routeArea }: { area: Area }) {
             </div>
           </nav>
 
-          <div className="nav-end">{cta}</div>
+          <div className="nav-end">
+            {cta}
+            <button type="button" className="nav-theme" onClick={toggleTheme} aria-label={theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro'}>
+              <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                <path d={theme === 'dark' ? 'M10 6.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.4 1.4M14.3 14.3l1.4 1.4M4.3 15.7l1.4-1.4M14.3 5.7l1.4-1.4' : 'M16.5 12.2A6.5 6.5 0 0 1 7.8 3.5a6.5 6.5 0 1 0 8.7 8.7Z'} />
+              </svg>
+            </button>
+          </div>
         </div>
 
         {current && (

@@ -11,7 +11,7 @@ const normalize = (s: string) =>
 
 function FilterButton({ pressed, onClick, count, children }: { pressed: boolean; onClick: () => void; count: number; children: ReactNode }) {
   return (
-    <button type="button" className="flex min-h-[44px] w-full cursor-pointer items-center justify-between gap-3 rounded-[999px] border border-transparent px-4 py-[0.4rem] text-left text-[0.95rem] leading-tight text-ink hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-white" aria-pressed={pressed} onClick={onClick}>
+    <button type="button" className="flex min-h-[44px] w-full cursor-pointer items-center justify-between gap-3 rounded-[999px] border border-transparent px-4 py-[0.4rem] text-left text-[0.95rem] leading-tight text-ink hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-(--on-accent)" aria-pressed={pressed} onClick={onClick}>
       <span>{children}</span>
       <span className="text-[0.85rem]">{count}</span>
     </button>

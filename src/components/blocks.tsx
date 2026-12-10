@@ -37,7 +37,7 @@ export function Tiles({ items, stacked = false }: { items: Item[]; stacked?: boo
         <li key={item.to} className={`flex grow ${basis}`}>
           <Link
             to={item.to}
-            className="flex w-full flex-col gap-3 rounded-[24px_4px] border border-line bg-white p-5 text-ink no-underline hover:border-accent hover:text-ink"
+            className="flex w-full flex-col gap-3 rounded-[24px_4px] border border-line bg-surface p-5 text-ink no-underline hover:border-accent hover:text-ink"
           >
             <span className="font-display text-[1.4rem] leading-[1.2] text-accent-deep">{item.label}</span>
             {item.text && <span className="text-[0.95rem] text-muted">{item.text}</span>}

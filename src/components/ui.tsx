@@ -40,15 +40,6 @@ export function BreathLine({ className }: { className: string }) {
   )
 }
 
-export function Closing({ items }: { items: Cta[] }) {
-  return (
-    <div className="wrap flex flex-col items-center py-[clamp(2.25rem,5vw,3.75rem)]">
-      <BreathLine className="h-[44px] max-w-[320px]" />
-      <Ctas items={items} className="justify-center" />
-    </div>
-  )
-}
-
 export function Photo({ src, alt, eager = false, className = 'aspect-4/3' }: {
   src: string
   alt: string

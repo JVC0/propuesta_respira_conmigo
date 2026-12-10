@@ -1,7 +1,7 @@
 import type { ContentPage } from '../content/pages'
 import { PageHead } from '../components/PageHead'
 import { ArticleSection, ProductStage, Rows, Tiles } from '../components/blocks'
-import { Closing, Ctas, BreathLine } from '../components/ui'
+import { Ctas, BreathLine } from '../components/ui'
 import { message as messageStyle } from '../components/styles'
 
 const SHOTS: Record<string, string[]> = {
@@ -44,8 +44,6 @@ export function Content({ page }: { page: ContentPage }) {
           </ArticleSection>
         ))}
       </div>
-
-      {page.sections.length > 0 && <Closing items={page.cta} />}
     </>
   )
 }

@@ -74,7 +74,7 @@ export function Contact() {
           <button className="button" type="submit" aria-describedby="aviso-correo">
             {area === 'medicaer' ? 'Contactar con MedicAer' : 'Pedir cita'}
           </button>
-          <p role="status" className={sent ? 'rounded-[10px] bg-white px-4 py-[0.8rem]' : 'sr-only'}>
+          <p role="status" className={sent ? 'rounded-[10px] bg-surface px-4 py-[0.8rem]' : 'sr-only'}>
             {sent && (
               <>
                 Se ha preparado un correo en tu programa de email. Envíalo para que nos llegue. Si no se ha abierto,
