@@ -171,4 +171,4 @@ html { scrollbar-gutter:stable; }
   .nav-quick .nav-cta { min-width:0; padding-inline:calc(.6 * var(--r)); white-space:normal; text-align:center; }
 }
 
-:root[data-theme='dark'] :is(.nav-logos img, .logo-plate) { filter:invert(1) hue-rotate(180deg) brightness(1.15) saturate(1.1); mix-blend-mode:normal; }
+:root[data-theme='dark'] :is(.nav-logos img, .logo-plate) { filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 0 5px rgba(255,255,255,.75)); mix-blend-mode:normal; }
